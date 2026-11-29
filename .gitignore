@@ -9,12 +9,28 @@
 !/assets/
 !/profile/
 !/.gitignore
+!/tools/
 
 # 站点可能用到的其它静态文件（有则上传，没有不影响）
 !/*.txt
 !/*.xml
 !/CNAME
 !/favicon.ico
+
+# 部署只发布 WebP：排除未优化的原始大图（本地保留，不影响后台生成）
+/assets/img/**/*.jpg
+/assets/img/**/*.jpeg
+/assets/img/**/*.png
+/assets/cert/**/*.jpg
+/assets/cert/**/*.jpeg
+/assets/cert/**/*.png
+
+# 打包输出目录不上传
+/dist/
+
+# 图片优化工具的临时备份与缓存不上传
+/tools/_html_backup/
+/tools/__pycache__/
 
 # ---------- 以下仅作说明，已被上面的 /* 覆盖 ----------
 # admin.py            后台程序（GitHub Pages 上跑不了，不需要）

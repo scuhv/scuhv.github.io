@@ -1,0 +1,2235 @@
+{
+  "img/avatar.jpg": {
+    "orig_w": 285,
+    "orig_h": 400,
+    "bytes_orig": 43448,
+    "variants": {
+      "285": {
+        "path": "img/optimized/avatar-285.webp",
+        "w": 285,
+        "h": 400,
+        "bytes": 11448
+      }
+    }
+  },
+  "img/avatar.png": {
+    "orig_w": 381,
+    "orig_h": 362,
+    "bytes_orig": 131398,
+    "variants": {
+      "381": {
+        "path": "img/optimized/avatar-381.webp",
+        "w": 381,
+        "h": 362,
+        "bytes": 6882
+      }
+    }
+  },
+  "img/books/16234fa3.png": {
+    "orig_w": 514,
+    "orig_h": 722,
+    "bytes_orig": 217604,
+    "variants": {
+      "480": {
+        "path": "img/optimized/books/16234fa3-480.webp",
+        "w": 480,
+        "h": 674,
+        "bytes": 24286
+      },
+      "514": {
+        "path": "img/optimized/books/16234fa3-514.webp",
+        "w": 514,
+        "h": 722,
+        "bytes": 26076
+      }
+    }
+  },
+  "img/books/28d9dd94.png": {
+    "orig_w": 405,
+    "orig_h": 497,
+    "bytes_orig": 170698,
+    "variants": {
+      "405": {
+        "path": "img/optimized/books/28d9dd94-405.webp",
+        "w": 405,
+        "h": 497,
+        "bytes": 18354
+      }
+    }
+  },
+  "img/female.png": {
+    "orig_w": 500,
+    "orig_h": 500,
+    "bytes_orig": 110658,
+    "variants": {
+      "480": {
+        "path": "img/optimized/female-480.webp",
+        "w": 480,
+        "h": 480,
+        "bytes": 7076
+      },
+      "500": {
+        "path": "img/optimized/female-500.webp",
+        "w": 500,
+        "h": 500,
+        "bytes": 5972
+      }
+    }
+  },
+  "img/gallery/0ab94a7c.png": {
+    "orig_w": 4032,
+    "orig_h": 3024,
+    "bytes_orig": 21586125,
+    "variants": {
+      "480": {
+        "path": "img/optimized/gallery/0ab94a7c-480.webp",
+        "w": 480,
+        "h": 360,
+        "bytes": 50716
+      },
+      "960": {
+        "path": "img/optimized/gallery/0ab94a7c-960.webp",
+        "w": 960,
+        "h": 720,
+        "bytes": 165844
+      },
+      "1920": {
+        "path": "img/optimized/gallery/0ab94a7c-1920.webp",
+        "w": 1920,
+        "h": 1440,
+        "bytes": 543620
+      },
+      "4032": {
+        "path": "img/optimized/gallery/0ab94a7c-4032.webp",
+        "w": 4032,
+        "h": 3024,
+        "bytes": 1566256
+      }
+    }
+  },
+  "img/gallery/91edab6e.jpg": {
+    "orig_w": 1997,
+    "orig_h": 1280,
+    "bytes_orig": 735121,
+    "variants": {
+      "480": {
+        "path": "img/optimized/gallery/91edab6e-480.webp",
+        "w": 480,
+        "h": 308,
+        "bytes": 27112
+      },
+      "960": {
+        "path": "img/optimized/gallery/91edab6e-960.webp",
+        "w": 960,
+        "h": 615,
+        "bytes": 69810
+      },
+      "1920": {
+        "path": "img/optimized/gallery/91edab6e-1920.webp",
+        "w": 1920,
+        "h": 1231,
+        "bytes": 176594
+      },
+      "1997": {
+        "path": "img/optimized/gallery/91edab6e-1997.webp",
+        "w": 1997,
+        "h": 1280,
+        "bytes": 176756
+      }
+    }
+  },
+  "img/gallery/9e45f123.jpg": {
+    "orig_w": 5212,
+    "orig_h": 3475,
+    "bytes_orig": 4727022,
+    "variants": {
+      "480": {
+        "path": "img/optimized/gallery/9e45f123-480.webp",
+        "w": 480,
+        "h": 320,
+        "bytes": 28770
+      },
+      "960": {
+        "path": "img/optimized/gallery/9e45f123-960.webp",
+        "w": 960,
+        "h": 640,
+        "bytes": 85472
+      },
+      "1920": {
+        "path": "img/optimized/gallery/9e45f123-1920.webp",
+        "w": 1920,
+        "h": 1280,
+        "bytes": 283348
+      },
+      "5212": {
+        "path": "img/optimized/gallery/9e45f123-5212.webp",
+        "w": 5212,
+        "h": 3475,
+        "bytes": 1573064
+      }
+    }
+  },
+  "img/gallery/aab13cd4.jpg": {
+    "orig_w": 2186,
+    "orig_h": 1280,
+    "bytes_orig": 890349,
+    "variants": {
+      "480": {
+        "path": "img/optimized/gallery/aab13cd4-480.webp",
+        "w": 480,
+        "h": 281,
+        "bytes": 28786
+      },
+      "960": {
+        "path": "img/optimized/gallery/aab13cd4-960.webp",
+        "w": 960,
+        "h": 562,
+        "bytes": 75530
+      },
+      "1920": {
+        "path": "img/optimized/gallery/aab13cd4-1920.webp",
+        "w": 1920,
+        "h": 1124,
+        "bytes": 193142
+      },
+      "2186": {
+        "path": "img/optimized/gallery/aab13cd4-2186.webp",
+        "w": 2186,
+        "h": 1280,
+        "bytes": 213416
+      }
+    }
+  },
+  "img/gallery/e47970a4.jpg": {
+    "orig_w": 5212,
+    "orig_h": 3475,
+    "bytes_orig": 5036780,
+    "variants": {
+      "480": {
+        "path": "img/optimized/gallery/e47970a4-480.webp",
+        "w": 480,
+        "h": 320,
+        "bytes": 30588
+      },
+      "960": {
+        "path": "img/optimized/gallery/e47970a4-960.webp",
+        "w": 960,
+        "h": 640,
+        "bytes": 91844
+      },
+      "1920": {
+        "path": "img/optimized/gallery/e47970a4-1920.webp",
+        "w": 1920,
+        "h": 1280,
+        "bytes": 303468
+      },
+      "5212": {
+        "path": "img/optimized/gallery/e47970a4-5212.webp",
+        "w": 5212,
+        "h": 3475,
+        "bytes": 1724782
+      }
+    }
+  },
+  "img/gallery/f9b03fe0.jpg": {
+    "orig_w": 2275,
+    "orig_h": 1279,
+    "bytes_orig": 544947,
+    "variants": {
+      "480": {
+        "path": "img/optimized/gallery/f9b03fe0-480.webp",
+        "w": 480,
+        "h": 270,
+        "bytes": 36904
+      },
+      "960": {
+        "path": "img/optimized/gallery/f9b03fe0-960.webp",
+        "w": 960,
+        "h": 540,
+        "bytes": 110342
+      },
+      "1920": {
+        "path": "img/optimized/gallery/f9b03fe0-1920.webp",
+        "w": 1920,
+        "h": 1079,
+        "bytes": 308994
+      },
+      "2275": {
+        "path": "img/optimized/gallery/f9b03fe0-2275.webp",
+        "w": 2275,
+        "h": 1279,
+        "bytes": 373320
+      }
+    }
+  },
+  "img/hardware/3b87cfe4-2.jpg": {
+    "orig_w": 4624,
+    "orig_h": 3468,
+    "bytes_orig": 5278892,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/3b87cfe4-2-480.webp",
+        "w": 480,
+        "h": 360,
+        "bytes": 18648
+      },
+      "960": {
+        "path": "img/optimized/hardware/3b87cfe4-2-960.webp",
+        "w": 960,
+        "h": 720,
+        "bytes": 49438
+      },
+      "1920": {
+        "path": "img/optimized/hardware/3b87cfe4-2-1920.webp",
+        "w": 1920,
+        "h": 1440,
+        "bytes": 140854
+      },
+      "4624": {
+        "path": "img/optimized/hardware/3b87cfe4-2-4624.webp",
+        "w": 4624,
+        "h": 3468,
+        "bytes": 485236
+      }
+    }
+  },
+  "img/hardware/3b87cfe4-5.jpg": {
+    "orig_w": 6950,
+    "orig_h": 4633,
+    "bytes_orig": 4784329,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/3b87cfe4-5-480.webp",
+        "w": 480,
+        "h": 320,
+        "bytes": 12170
+      },
+      "960": {
+        "path": "img/optimized/hardware/3b87cfe4-5-960.webp",
+        "w": 960,
+        "h": 640,
+        "bytes": 28508
+      },
+      "1920": {
+        "path": "img/optimized/hardware/3b87cfe4-5-1920.webp",
+        "w": 1920,
+        "h": 1280,
+        "bytes": 82000
+      },
+      "6950": {
+        "path": "img/optimized/hardware/3b87cfe4-5-6950.webp",
+        "w": 6950,
+        "h": 4633,
+        "bytes": 924826
+      }
+    }
+  },
+  "img/hardware/3b87cfe4-6.jpg": {
+    "orig_w": 6950,
+    "orig_h": 4633,
+    "bytes_orig": 5106432,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/3b87cfe4-6-480.webp",
+        "w": 480,
+        "h": 320,
+        "bytes": 13194
+      },
+      "960": {
+        "path": "img/optimized/hardware/3b87cfe4-6-960.webp",
+        "w": 960,
+        "h": 640,
+        "bytes": 30958
+      },
+      "1920": {
+        "path": "img/optimized/hardware/3b87cfe4-6-1920.webp",
+        "w": 1920,
+        "h": 1280,
+        "bytes": 90362
+      },
+      "6950": {
+        "path": "img/optimized/hardware/3b87cfe4-6-6950.webp",
+        "w": 6950,
+        "h": 4633,
+        "bytes": 1004024
+      }
+    }
+  },
+  "img/hardware/3b87cfe4-7.jpg": {
+    "orig_w": 6950,
+    "orig_h": 4633,
+    "bytes_orig": 5602744,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/3b87cfe4-7-480.webp",
+        "w": 480,
+        "h": 320,
+        "bytes": 17144
+      },
+      "960": {
+        "path": "img/optimized/hardware/3b87cfe4-7-960.webp",
+        "w": 960,
+        "h": 640,
+        "bytes": 41136
+      },
+      "1920": {
+        "path": "img/optimized/hardware/3b87cfe4-7-1920.webp",
+        "w": 1920,
+        "h": 1280,
+        "bytes": 127018
+      },
+      "6950": {
+        "path": "img/optimized/hardware/3b87cfe4-7-6950.webp",
+        "w": 6950,
+        "h": 4633,
+        "bytes": 1264080
+      }
+    }
+  },
+  "img/hardware/3b87cfe4-8.jpg": {
+    "orig_w": 6950,
+    "orig_h": 4633,
+    "bytes_orig": 6040196,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/3b87cfe4-8-480.webp",
+        "w": 480,
+        "h": 320,
+        "bytes": 19114
+      },
+      "960": {
+        "path": "img/optimized/hardware/3b87cfe4-8-960.webp",
+        "w": 960,
+        "h": 640,
+        "bytes": 46040
+      },
+      "1920": {
+        "path": "img/optimized/hardware/3b87cfe4-8-1920.webp",
+        "w": 1920,
+        "h": 1280,
+        "bytes": 128948
+      },
+      "6950": {
+        "path": "img/optimized/hardware/3b87cfe4-8-6950.webp",
+        "w": 6950,
+        "h": 4633,
+        "bytes": 1326424
+      }
+    }
+  },
+  "img/hardware/3b87cfe4-9.jpg": {
+    "orig_w": 6950,
+    "orig_h": 4633,
+    "bytes_orig": 6423616,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/3b87cfe4-9-480.webp",
+        "w": 480,
+        "h": 320,
+        "bytes": 13714
+      },
+      "960": {
+        "path": "img/optimized/hardware/3b87cfe4-9-960.webp",
+        "w": 960,
+        "h": 640,
+        "bytes": 33112
+      },
+      "1920": {
+        "path": "img/optimized/hardware/3b87cfe4-9-1920.webp",
+        "w": 1920,
+        "h": 1280,
+        "bytes": 96636
+      },
+      "6950": {
+        "path": "img/optimized/hardware/3b87cfe4-9-6950.webp",
+        "w": 6950,
+        "h": 4633,
+        "bytes": 1466870
+      }
+    }
+  },
+  "img/hardware/78180770-1.jpg": {
+    "orig_w": 5274,
+    "orig_h": 7911,
+    "bytes_orig": 12425144,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/78180770-1-480.webp",
+        "w": 480,
+        "h": 720,
+        "bytes": 10944
+      },
+      "960": {
+        "path": "img/optimized/hardware/78180770-1-960.webp",
+        "w": 960,
+        "h": 1440,
+        "bytes": 27718
+      },
+      "1920": {
+        "path": "img/optimized/hardware/78180770-1-1920.webp",
+        "w": 1920,
+        "h": 2880,
+        "bytes": 89262
+      },
+      "5274": {
+        "path": "img/optimized/hardware/78180770-1-5274.webp",
+        "w": 5274,
+        "h": 7911,
+        "bytes": 455400
+      }
+    }
+  },
+  "img/hardware/78180770-1.png": {
+    "orig_w": 847,
+    "orig_h": 456,
+    "bytes_orig": 421150,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/78180770-1-480.webp",
+        "w": 480,
+        "h": 258,
+        "bytes": 10560
+      },
+      "847": {
+        "path": "img/optimized/hardware/78180770-1-847.webp",
+        "w": 847,
+        "h": 456,
+        "bytes": 19876
+      }
+    }
+  },
+  "img/hardware/78180770-2.jpg": {
+    "orig_w": 8688,
+    "orig_h": 5792,
+    "bytes_orig": 10534170,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/78180770-2-480.webp",
+        "w": 480,
+        "h": 320,
+        "bytes": 10150
+      },
+      "960": {
+        "path": "img/optimized/hardware/78180770-2-960.webp",
+        "w": 960,
+        "h": 640,
+        "bytes": 26306
+      },
+      "1920": {
+        "path": "img/optimized/hardware/78180770-2-1920.webp",
+        "w": 1920,
+        "h": 1280,
+        "bytes": 82716
+      },
+      "8688": {
+        "path": "img/optimized/hardware/78180770-2-8688.webp",
+        "w": 8688,
+        "h": 5792,
+        "bytes": 788780
+      }
+    }
+  },
+  "img/hardware/78180770-4.jpg": {
+    "orig_w": 4348,
+    "orig_h": 3208,
+    "bytes_orig": 3793536,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/78180770-4-480.webp",
+        "w": 480,
+        "h": 354,
+        "bytes": 8556
+      },
+      "960": {
+        "path": "img/optimized/hardware/78180770-4-960.webp",
+        "w": 960,
+        "h": 708,
+        "bytes": 29402
+      },
+      "1920": {
+        "path": "img/optimized/hardware/78180770-4-1920.webp",
+        "w": 1920,
+        "h": 1417,
+        "bytes": 150228
+      },
+      "4348": {
+        "path": "img/optimized/hardware/78180770-4-4348.webp",
+        "w": 4348,
+        "h": 3208,
+        "bytes": 621752
+      }
+    }
+  },
+  "img/hardware/82bbcbd3-1.jpg": {
+    "orig_w": 810,
+    "orig_h": 1440,
+    "bytes_orig": 556579,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/82bbcbd3-1-480.webp",
+        "w": 480,
+        "h": 853,
+        "bytes": 43966
+      },
+      "810": {
+        "path": "img/optimized/hardware/82bbcbd3-1-810.webp",
+        "w": 810,
+        "h": 1440,
+        "bytes": 82110
+      }
+    }
+  },
+  "img/hardware/82bbcbd3-1.png": {
+    "orig_w": 1420,
+    "orig_h": 971,
+    "bytes_orig": 961382,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/82bbcbd3-1-480.webp",
+        "w": 480,
+        "h": 328,
+        "bytes": 32662
+      },
+      "960": {
+        "path": "img/optimized/hardware/82bbcbd3-1-960.webp",
+        "w": 960,
+        "h": 656,
+        "bytes": 82546
+      },
+      "1420": {
+        "path": "img/optimized/hardware/82bbcbd3-1-1420.webp",
+        "w": 1420,
+        "h": 971,
+        "bytes": 127060
+      }
+    }
+  },
+  "img/hardware/82bbcbd3-2.jpg": {
+    "orig_w": 4549,
+    "orig_h": 2772,
+    "bytes_orig": 2142438,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/82bbcbd3-2-480.webp",
+        "w": 480,
+        "h": 292,
+        "bytes": 8046
+      },
+      "960": {
+        "path": "img/optimized/hardware/82bbcbd3-2-960.webp",
+        "w": 960,
+        "h": 585,
+        "bytes": 30216
+      },
+      "1920": {
+        "path": "img/optimized/hardware/82bbcbd3-2-1920.webp",
+        "w": 1920,
+        "h": 1170,
+        "bytes": 137956
+      },
+      "4549": {
+        "path": "img/optimized/hardware/82bbcbd3-2-4549.webp",
+        "w": 4549,
+        "h": 2772,
+        "bytes": 584720
+      }
+    }
+  },
+  "img/hardware/82bbcbd3-3.jpg": {
+    "orig_w": 4586,
+    "orig_h": 3034,
+    "bytes_orig": 3306366,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/82bbcbd3-3-480.webp",
+        "w": 480,
+        "h": 318,
+        "bytes": 8644
+      },
+      "960": {
+        "path": "img/optimized/hardware/82bbcbd3-3-960.webp",
+        "w": 960,
+        "h": 635,
+        "bytes": 27270
+      },
+      "1920": {
+        "path": "img/optimized/hardware/82bbcbd3-3-1920.webp",
+        "w": 1920,
+        "h": 1270,
+        "bytes": 120706
+      },
+      "4586": {
+        "path": "img/optimized/hardware/82bbcbd3-3-4586.webp",
+        "w": 4586,
+        "h": 3034,
+        "bytes": 795470
+      }
+    }
+  },
+  "img/hardware/82bbcbd3-4.jpg": {
+    "orig_w": 1703,
+    "orig_h": 1095,
+    "bytes_orig": 213594,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/82bbcbd3-4-480.webp",
+        "w": 480,
+        "h": 309,
+        "bytes": 7996
+      },
+      "960": {
+        "path": "img/optimized/hardware/82bbcbd3-4-960.webp",
+        "w": 960,
+        "h": 617,
+        "bytes": 22772
+      },
+      "1703": {
+        "path": "img/optimized/hardware/82bbcbd3-4-1703.webp",
+        "w": 1703,
+        "h": 1095,
+        "bytes": 59028
+      }
+    }
+  },
+  "img/hardware/82bbcbd3-5.jpg": {
+    "orig_w": 4574,
+    "orig_h": 2987,
+    "bytes_orig": 3173963,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/82bbcbd3-5-480.webp",
+        "w": 480,
+        "h": 313,
+        "bytes": 9202
+      },
+      "960": {
+        "path": "img/optimized/hardware/82bbcbd3-5-960.webp",
+        "w": 960,
+        "h": 627,
+        "bytes": 24358
+      },
+      "1920": {
+        "path": "img/optimized/hardware/82bbcbd3-5-1920.webp",
+        "w": 1920,
+        "h": 1254,
+        "bytes": 96784
+      },
+      "4574": {
+        "path": "img/optimized/hardware/82bbcbd3-5-4574.webp",
+        "w": 4574,
+        "h": 2987,
+        "bytes": 759712
+      }
+    }
+  },
+  "img/hardware/82bbcbd3-6.jpg": {
+    "orig_w": 810,
+    "orig_h": 1440,
+    "bytes_orig": 336145,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/82bbcbd3-6-480.webp",
+        "w": 480,
+        "h": 853,
+        "bytes": 16068
+      },
+      "810": {
+        "path": "img/optimized/hardware/82bbcbd3-6-810.webp",
+        "w": 810,
+        "h": 1440,
+        "bytes": 31056
+      }
+    }
+  },
+  "img/hardware/82bbcbd3-7.jpg": {
+    "orig_w": 1612,
+    "orig_h": 933,
+    "bytes_orig": 276951,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/82bbcbd3-7-480.webp",
+        "w": 480,
+        "h": 278,
+        "bytes": 14864
+      },
+      "960": {
+        "path": "img/optimized/hardware/82bbcbd3-7-960.webp",
+        "w": 960,
+        "h": 556,
+        "bytes": 40658
+      },
+      "1612": {
+        "path": "img/optimized/hardware/82bbcbd3-7-1612.webp",
+        "w": 1612,
+        "h": 933,
+        "bytes": 90816
+      }
+    }
+  },
+  "img/hardware/82bbcbd3-8.jpg": {
+    "orig_w": 1700,
+    "orig_h": 1280,
+    "bytes_orig": 163323,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/82bbcbd3-8-480.webp",
+        "w": 480,
+        "h": 361,
+        "bytes": 23490
+      },
+      "960": {
+        "path": "img/optimized/hardware/82bbcbd3-8-960.webp",
+        "w": 960,
+        "h": 723,
+        "bytes": 65864
+      },
+      "1700": {
+        "path": "img/optimized/hardware/82bbcbd3-8-1700.webp",
+        "w": 1700,
+        "h": 1280,
+        "bytes": 147546
+      }
+    }
+  },
+  "img/hardware/82bbcbd3-9.jpg": {
+    "orig_w": 1609,
+    "orig_h": 1062,
+    "bytes_orig": 245563,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/82bbcbd3-9-480.webp",
+        "w": 480,
+        "h": 317,
+        "bytes": 13634
+      },
+      "960": {
+        "path": "img/optimized/hardware/82bbcbd3-9-960.webp",
+        "w": 960,
+        "h": 634,
+        "bytes": 36476
+      },
+      "1609": {
+        "path": "img/optimized/hardware/82bbcbd3-9-1609.webp",
+        "w": 1609,
+        "h": 1062,
+        "bytes": 79438
+      }
+    }
+  },
+  "img/logos/94E8A80E2D9946416631218C4D4_B51882AC_20146.png": {
+    "orig_w": 381,
+    "orig_h": 362,
+    "bytes_orig": 131398,
+    "variants": {
+      "381": {
+        "path": "img/optimized/logos/94E8A80E2D9946416631218C4D4_B51882AC_20146-381.webp",
+        "w": 381,
+        "h": 362,
+        "bytes": 6882
+      }
+    }
+  },
+  "img/logos/c854da5d55a5.jpg": {
+    "orig_w": 4624,
+    "orig_h": 3468,
+    "bytes_orig": 6831027,
+    "variants": {
+      "480": {
+        "path": "img/optimized/logos/c854da5d55a5-480.webp",
+        "w": 480,
+        "h": 360,
+        "bytes": 24782
+      },
+      "960": {
+        "path": "img/optimized/logos/c854da5d55a5-960.webp",
+        "w": 960,
+        "h": 720,
+        "bytes": 104580
+      },
+      "1920": {
+        "path": "img/optimized/logos/c854da5d55a5-1920.webp",
+        "w": 1920,
+        "h": 1440,
+        "bytes": 417078
+      },
+      "4624": {
+        "path": "img/optimized/logos/c854da5d55a5-4624.webp",
+        "w": 4624,
+        "h": 3468,
+        "bytes": 1196872
+      }
+    }
+  },
+  "img/logos/cropped-cvf-s.jpg": {
+    "orig_w": 2691,
+    "orig_h": 1737,
+    "bytes_orig": 317216,
+    "variants": {
+      "480": {
+        "path": "img/optimized/logos/cropped-cvf-s-480.webp",
+        "w": 480,
+        "h": 310,
+        "bytes": 3688
+      },
+      "960": {
+        "path": "img/optimized/logos/cropped-cvf-s-960.webp",
+        "w": 960,
+        "h": 620,
+        "bytes": 7428
+      },
+      "1920": {
+        "path": "img/optimized/logos/cropped-cvf-s-1920.webp",
+        "w": 1920,
+        "h": 1239,
+        "bytes": 16268
+      },
+      "2691": {
+        "path": "img/optimized/logos/cropped-cvf-s-2691.webp",
+        "w": 2691,
+        "h": 1737,
+        "bytes": 26690
+      }
+    }
+  },
+  "img/logos/dblp.png": {
+    "orig_w": 110,
+    "orig_h": 122,
+    "bytes_orig": 6434,
+    "variants": {
+      "110": {
+        "path": "img/optimized/logos/dblp-110.webp",
+        "w": 110,
+        "h": 122,
+        "bytes": 2980
+      }
+    }
+  },
+  "img/logos/dcic-china.png": {
+    "orig_w": 168,
+    "orig_h": 60,
+    "bytes_orig": 13037,
+    "variants": {
+      "168": {
+        "path": "img/optimized/logos/dcic-china-168.webp",
+        "w": 168,
+        "h": 60,
+        "bytes": 6404
+      }
+    }
+  },
+  "img/logos/google.png": {
+    "orig_w": 190,
+    "orig_h": 63,
+    "bytes_orig": 6415,
+    "variants": {
+      "190": {
+        "path": "img/optimized/logos/google-190.webp",
+        "w": 190,
+        "h": 63,
+        "bytes": 3496
+      }
+    }
+  },
+  "img/logos/huggingface.png": {
+    "orig_w": 232,
+    "orig_h": 231,
+    "bytes_orig": 34662,
+    "variants": {
+      "232": {
+        "path": "img/optimized/logos/huggingface-232.webp",
+        "w": 232,
+        "h": 231,
+        "bytes": 3506
+      }
+    }
+  },
+  "img/logos/jiangdabai.png": {
+    "orig_w": 128,
+    "orig_h": 126,
+    "bytes_orig": 20646,
+    "variants": {
+      "128": {
+        "path": "img/optimized/logos/jiangdabai-128.webp",
+        "w": 128,
+        "h": 126,
+        "bytes": 2730
+      }
+    }
+  },
+  "img/logos/jishijiao.png": {
+    "orig_w": 216,
+    "orig_h": 87,
+    "bytes_orig": 8068,
+    "variants": {
+      "216": {
+        "path": "img/optimized/logos/jishijiao-216.webp",
+        "w": 216,
+        "h": 87,
+        "bytes": 4732
+      }
+    }
+  },
+  "img/logos/kaibote.png": {
+    "orig_w": 926,
+    "orig_h": 296,
+    "bytes_orig": 106072,
+    "variants": {
+      "480": {
+        "path": "img/optimized/logos/kaibote-480.webp",
+        "w": 480,
+        "h": 153,
+        "bytes": 23330
+      },
+      "926": {
+        "path": "img/optimized/logos/kaibote-926.webp",
+        "w": 926,
+        "h": 296,
+        "bytes": 36622
+      }
+    }
+  },
+  "img/logos/letpub.png": {
+    "orig_w": 178,
+    "orig_h": 70,
+    "bytes_orig": 9000,
+    "variants": {
+      "178": {
+        "path": "img/optimized/logos/letpub-178.webp",
+        "w": 178,
+        "h": 70,
+        "bytes": 2652
+      }
+    }
+  },
+  "img/logos/main-logo.png": {
+    "orig_w": 310,
+    "orig_h": 70,
+    "bytes_orig": 13712,
+    "variants": {
+      "310": {
+        "path": "img/optimized/logos/main-logo-310.webp",
+        "w": 310,
+        "h": 70,
+        "bytes": 4392
+      }
+    }
+  },
+  "img/logos/ModelScope.jpg": {
+    "orig_w": 279,
+    "orig_h": 169,
+    "bytes_orig": 11541,
+    "variants": {
+      "279": {
+        "path": "img/optimized/logos/ModelScope-279.webp",
+        "w": 279,
+        "h": 169,
+        "bytes": 1586
+      }
+    }
+  },
+  "img/logos/neurips.png": {
+    "orig_w": 688,
+    "orig_h": 202,
+    "bytes_orig": 81755,
+    "variants": {
+      "480": {
+        "path": "img/optimized/logos/neurips-480.webp",
+        "w": 480,
+        "h": 141,
+        "bytes": 3946
+      },
+      "688": {
+        "path": "img/optimized/logos/neurips-688.webp",
+        "w": 688,
+        "h": 202,
+        "bytes": 6042
+      }
+    }
+  },
+  "img/logos/ollama-nav.png": {
+    "orig_w": 96,
+    "orig_h": 112,
+    "bytes_orig": 4782,
+    "variants": {
+      "96": {
+        "path": "img/optimized/logos/ollama-nav-96.webp",
+        "w": 96,
+        "h": 112,
+        "bytes": 2296
+      }
+    }
+  },
+  "img/logos/OpenRouter.png": {
+    "orig_w": 40,
+    "orig_h": 47,
+    "bytes_orig": 2462,
+    "variants": {
+      "40": {
+        "path": "img/optimized/logos/OpenRouter-40.webp",
+        "w": 40,
+        "h": 47,
+        "bytes": 902
+      }
+    }
+  },
+  "img/logos/pytorch.jpg": {
+    "orig_w": 156,
+    "orig_h": 190,
+    "bytes_orig": 7793,
+    "variants": {
+      "156": {
+        "path": "img/optimized/logos/pytorch-156.webp",
+        "w": 156,
+        "h": 190,
+        "bytes": 2468
+      }
+    }
+  },
+  "img/logos/sichuandianzi.png": {
+    "orig_w": 520,
+    "orig_h": 94,
+    "bytes_orig": 36575,
+    "variants": {
+      "480": {
+        "path": "img/optimized/logos/sichuandianzi-480.webp",
+        "w": 480,
+        "h": 87,
+        "bytes": 14526
+      },
+      "520": {
+        "path": "img/optimized/logos/sichuandianzi-520.webp",
+        "w": 520,
+        "h": 94,
+        "bytes": 11710
+      }
+    }
+  },
+  "img/logos/zhiwang.png": {
+    "orig_w": 520,
+    "orig_h": 265,
+    "bytes_orig": 101251,
+    "variants": {
+      "480": {
+        "path": "img/optimized/logos/zhiwang-480.webp",
+        "w": 480,
+        "h": 245,
+        "bytes": 12028
+      },
+      "520": {
+        "path": "img/optimized/logos/zhiwang-520.webp",
+        "w": 520,
+        "h": 265,
+        "bytes": 13966
+      }
+    }
+  },
+  "img/male.png": {
+    "orig_w": 500,
+    "orig_h": 500,
+    "bytes_orig": 77711,
+    "variants": {
+      "480": {
+        "path": "img/optimized/male-480.webp",
+        "w": 480,
+        "h": 480,
+        "bytes": 3844
+      },
+      "500": {
+        "path": "img/optimized/male-500.webp",
+        "w": 500,
+        "h": 500,
+        "bytes": 3568
+      }
+    }
+  },
+  "img/opensource/9127964b.png": {
+    "orig_w": 1920,
+    "orig_h": 911,
+    "bytes_orig": 364384,
+    "variants": {
+      "480": {
+        "path": "img/optimized/opensource/9127964b-480.webp",
+        "w": 480,
+        "h": 228,
+        "bytes": 16568
+      },
+      "960": {
+        "path": "img/optimized/opensource/9127964b-960.webp",
+        "w": 960,
+        "h": 456,
+        "bytes": 52916
+      },
+      "1920": {
+        "path": "img/optimized/opensource/9127964b-1920.webp",
+        "w": 1920,
+        "h": 911,
+        "bytes": 178858
+      }
+    }
+  },
+  "img/opensource/b5f6c805.png": {
+    "orig_w": 1920,
+    "orig_h": 1152,
+    "bytes_orig": 74290,
+    "variants": {
+      "480": {
+        "path": "img/optimized/opensource/b5f6c805-480.webp",
+        "w": 480,
+        "h": 288,
+        "bytes": 5612
+      },
+      "960": {
+        "path": "img/optimized/opensource/b5f6c805-960.webp",
+        "w": 960,
+        "h": 576,
+        "bytes": 17086
+      },
+      "1920": {
+        "path": "img/optimized/opensource/b5f6c805-1920.webp",
+        "w": 1920,
+        "h": 1152,
+        "bytes": 56258
+      }
+    }
+  },
+  "img/opensource/cd57a7a1.png": {
+    "orig_w": 1920,
+    "orig_h": 911,
+    "bytes_orig": 280178,
+    "variants": {
+      "480": {
+        "path": "img/optimized/opensource/cd57a7a1-480.webp",
+        "w": 480,
+        "h": 228,
+        "bytes": 14920
+      },
+      "960": {
+        "path": "img/optimized/opensource/cd57a7a1-960.webp",
+        "w": 960,
+        "h": 456,
+        "bytes": 45892
+      },
+      "1920": {
+        "path": "img/optimized/opensource/cd57a7a1-1920.webp",
+        "w": 1920,
+        "h": 911,
+        "bytes": 137630
+      }
+    }
+  },
+  "img/products/013af1ca.jpg": {
+    "orig_w": 2275,
+    "orig_h": 1279,
+    "bytes_orig": 544947,
+    "variants": {
+      "480": {
+        "path": "img/optimized/products/013af1ca-480.webp",
+        "w": 480,
+        "h": 270,
+        "bytes": 36904
+      },
+      "960": {
+        "path": "img/optimized/products/013af1ca-960.webp",
+        "w": 960,
+        "h": 540,
+        "bytes": 110342
+      },
+      "1920": {
+        "path": "img/optimized/products/013af1ca-1920.webp",
+        "w": 1920,
+        "h": 1079,
+        "bytes": 308994
+      },
+      "2275": {
+        "path": "img/optimized/products/013af1ca-2275.webp",
+        "w": 2275,
+        "h": 1279,
+        "bytes": 373320
+      }
+    }
+  },
+  "img/products/3b87cfe4.jpg": {
+    "orig_w": 2186,
+    "orig_h": 1280,
+    "bytes_orig": 890349,
+    "variants": {
+      "480": {
+        "path": "img/optimized/products/3b87cfe4-480.webp",
+        "w": 480,
+        "h": 281,
+        "bytes": 28786
+      },
+      "960": {
+        "path": "img/optimized/products/3b87cfe4-960.webp",
+        "w": 960,
+        "h": 562,
+        "bytes": 75530
+      },
+      "1920": {
+        "path": "img/optimized/products/3b87cfe4-1920.webp",
+        "w": 1920,
+        "h": 1124,
+        "bytes": 193142
+      },
+      "2186": {
+        "path": "img/optimized/products/3b87cfe4-2186.webp",
+        "w": 2186,
+        "h": 1280,
+        "bytes": 213416
+      }
+    }
+  },
+  "img/products/82bbcbd3.jpg": {
+    "orig_w": 1997,
+    "orig_h": 1280,
+    "bytes_orig": 735121,
+    "variants": {
+      "480": {
+        "path": "img/optimized/products/82bbcbd3-480.webp",
+        "w": 480,
+        "h": 308,
+        "bytes": 27112
+      },
+      "960": {
+        "path": "img/optimized/products/82bbcbd3-960.webp",
+        "w": 960,
+        "h": 615,
+        "bytes": 69810
+      },
+      "1920": {
+        "path": "img/optimized/products/82bbcbd3-1920.webp",
+        "w": 1920,
+        "h": 1231,
+        "bytes": 176594
+      },
+      "1997": {
+        "path": "img/optimized/products/82bbcbd3-1997.webp",
+        "w": 1997,
+        "h": 1280,
+        "bytes": 176756
+      }
+    }
+  },
+  "img/projects/44c5af26-paper344c00.png": {
+    "orig_w": 1183,
+    "orig_h": 832,
+    "bytes_orig": 520846,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/44c5af26-paper344c00-480.webp",
+        "w": 480,
+        "h": 338,
+        "bytes": 22340
+      },
+      "960": {
+        "path": "img/optimized/projects/44c5af26-paper344c00-960.webp",
+        "w": 960,
+        "h": 675,
+        "bytes": 59268
+      },
+      "1183": {
+        "path": "img/optimized/projects/44c5af26-paper344c00-1183.webp",
+        "w": 1183,
+        "h": 832,
+        "bytes": 75108
+      }
+    }
+  },
+  "img/projects/44c5af26.png": {
+    "orig_w": 1672,
+    "orig_h": 941,
+    "bytes_orig": 1748172,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/44c5af26-480.webp",
+        "w": 480,
+        "h": 270,
+        "bytes": 25106
+      },
+      "960": {
+        "path": "img/optimized/projects/44c5af26-960.webp",
+        "w": 960,
+        "h": 540,
+        "bytes": 67478
+      },
+      "1672": {
+        "path": "img/optimized/projects/44c5af26-1672.webp",
+        "w": 1672,
+        "h": 941,
+        "bytes": 131900
+      }
+    }
+  },
+  "img/projects/9e9f16b5-papera68225.png": {
+    "orig_w": 1799,
+    "orig_h": 1040,
+    "bytes_orig": 984474,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/9e9f16b5-papera68225-480.webp",
+        "w": 480,
+        "h": 277,
+        "bytes": 29842
+      },
+      "960": {
+        "path": "img/optimized/projects/9e9f16b5-papera68225-960.webp",
+        "w": 960,
+        "h": 555,
+        "bytes": 81306
+      },
+      "1799": {
+        "path": "img/optimized/projects/9e9f16b5-papera68225-1799.webp",
+        "w": 1799,
+        "h": 1040,
+        "bytes": 179444
+      }
+    }
+  },
+  "img/projects/9e9f16b5.png": {
+    "orig_w": 1557,
+    "orig_h": 834,
+    "bytes_orig": 327168,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/9e9f16b5-480.webp",
+        "w": 480,
+        "h": 257,
+        "bytes": 21578
+      },
+      "960": {
+        "path": "img/optimized/projects/9e9f16b5-960.webp",
+        "w": 960,
+        "h": 514,
+        "bytes": 48666
+      },
+      "1557": {
+        "path": "img/optimized/projects/9e9f16b5-1557.webp",
+        "w": 1557,
+        "h": 834,
+        "bytes": 81620
+      }
+    }
+  },
+  "img/projects/b1c3f7ab-paper546016.png": {
+    "orig_w": 1488,
+    "orig_h": 809,
+    "bytes_orig": 928712,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/b1c3f7ab-paper546016-480.webp",
+        "w": 480,
+        "h": 261,
+        "bytes": 23914
+      },
+      "960": {
+        "path": "img/optimized/projects/b1c3f7ab-paper546016-960.webp",
+        "w": 960,
+        "h": 522,
+        "bytes": 60170
+      },
+      "1488": {
+        "path": "img/optimized/projects/b1c3f7ab-paper546016-1488.webp",
+        "w": 1488,
+        "h": 809,
+        "bytes": 97946
+      }
+    }
+  },
+  "img/projects/b1c3f7ab.png": {
+    "orig_w": 1645,
+    "orig_h": 747,
+    "bytes_orig": 690800,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/b1c3f7ab-480.webp",
+        "w": 480,
+        "h": 218,
+        "bytes": 29244
+      },
+      "960": {
+        "path": "img/optimized/projects/b1c3f7ab-960.webp",
+        "w": 960,
+        "h": 436,
+        "bytes": 77646
+      },
+      "1645": {
+        "path": "img/optimized/projects/b1c3f7ab-1645.webp",
+        "w": 1645,
+        "h": 747,
+        "bytes": 148008
+      }
+    }
+  },
+  "img/projects/bff067b6-p1.png": {
+    "orig_w": 1672,
+    "orig_h": 941,
+    "bytes_orig": 2077197,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/bff067b6-p1-480.webp",
+        "w": 480,
+        "h": 270,
+        "bytes": 32266
+      },
+      "960": {
+        "path": "img/optimized/projects/bff067b6-p1-960.webp",
+        "w": 960,
+        "h": 540,
+        "bytes": 97028
+      },
+      "1672": {
+        "path": "img/optimized/projects/bff067b6-p1-1672.webp",
+        "w": 1672,
+        "h": 941,
+        "bytes": 209744
+      }
+    }
+  },
+  "img/projects/bff067b6-p2.png": {
+    "orig_w": 1672,
+    "orig_h": 941,
+    "bytes_orig": 2030357,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/bff067b6-p2-480.webp",
+        "w": 480,
+        "h": 270,
+        "bytes": 30556
+      },
+      "960": {
+        "path": "img/optimized/projects/bff067b6-p2-960.webp",
+        "w": 960,
+        "h": 540,
+        "bytes": 89320
+      },
+      "1672": {
+        "path": "img/optimized/projects/bff067b6-p2-1672.webp",
+        "w": 1672,
+        "h": 941,
+        "bytes": 196562
+      }
+    }
+  },
+  "img/projects/bff067b6-paper723376.png": {
+    "orig_w": 1494,
+    "orig_h": 792,
+    "bytes_orig": 243959,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/bff067b6-paper723376-480.webp",
+        "w": 480,
+        "h": 254,
+        "bytes": 19396
+      },
+      "960": {
+        "path": "img/optimized/projects/bff067b6-paper723376-960.webp",
+        "w": 960,
+        "h": 509,
+        "bytes": 48200
+      },
+      "1494": {
+        "path": "img/optimized/projects/bff067b6-paper723376-1494.webp",
+        "w": 1494,
+        "h": 792,
+        "bytes": 76746
+      }
+    }
+  },
+  "img/projects/bff067b6-paper7bec66.png": {
+    "orig_w": 1606,
+    "orig_h": 727,
+    "bytes_orig": 209591,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/bff067b6-paper7bec66-480.webp",
+        "w": 480,
+        "h": 217,
+        "bytes": 16988
+      },
+      "960": {
+        "path": "img/optimized/projects/bff067b6-paper7bec66-960.webp",
+        "w": 960,
+        "h": 435,
+        "bytes": 42812
+      },
+      "1606": {
+        "path": "img/optimized/projects/bff067b6-paper7bec66-1606.webp",
+        "w": 1606,
+        "h": 727,
+        "bytes": 72860
+      }
+    }
+  },
+  "img/projects/bff067b6-paperb1520c.png": {
+    "orig_w": 1009,
+    "orig_h": 1019,
+    "bytes_orig": 372179,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/bff067b6-paperb1520c-480.webp",
+        "w": 480,
+        "h": 485,
+        "bytes": 39280
+      },
+      "960": {
+        "path": "img/optimized/projects/bff067b6-paperb1520c-960.webp",
+        "w": 960,
+        "h": 970,
+        "bytes": 99004
+      },
+      "1009": {
+        "path": "img/optimized/projects/bff067b6-paperb1520c-1009.webp",
+        "w": 1009,
+        "h": 1019,
+        "bytes": 104064
+      }
+    }
+  },
+  "img/projects/bff067b6-paperc32111.png": {
+    "orig_w": 1806,
+    "orig_h": 779,
+    "bytes_orig": 477639,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/bff067b6-paperc32111-480.webp",
+        "w": 480,
+        "h": 207,
+        "bytes": 13992
+      },
+      "960": {
+        "path": "img/optimized/projects/bff067b6-paperc32111-960.webp",
+        "w": 960,
+        "h": 414,
+        "bytes": 33286
+      },
+      "1806": {
+        "path": "img/optimized/projects/bff067b6-paperc32111-1806.webp",
+        "w": 1806,
+        "h": 779,
+        "bytes": 66514
+      }
+    }
+  },
+  "img/projects/bff067b6-paperdd6284.png": {
+    "orig_w": 1672,
+    "orig_h": 926,
+    "bytes_orig": 389174,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/bff067b6-paperdd6284-480.webp",
+        "w": 480,
+        "h": 266,
+        "bytes": 25246
+      },
+      "960": {
+        "path": "img/optimized/projects/bff067b6-paperdd6284-960.webp",
+        "w": 960,
+        "h": 532,
+        "bytes": 62602
+      },
+      "1672": {
+        "path": "img/optimized/projects/bff067b6-paperdd6284-1672.webp",
+        "w": 1672,
+        "h": 926,
+        "bytes": 112420
+      }
+    }
+  },
+  "img/projects/bff067b6-paperff6796.png": {
+    "orig_w": 1732,
+    "orig_h": 866,
+    "bytes_orig": 489364,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/bff067b6-paperff6796-480.webp",
+        "w": 480,
+        "h": 240,
+        "bytes": 13514
+      },
+      "960": {
+        "path": "img/optimized/projects/bff067b6-paperff6796-960.webp",
+        "w": 960,
+        "h": 480,
+        "bytes": 33712
+      },
+      "1732": {
+        "path": "img/optimized/projects/bff067b6-paperff6796-1732.webp",
+        "w": 1732,
+        "h": 866,
+        "bytes": 67882
+      }
+    }
+  },
+  "img/projects/bff067b6.png": {
+    "orig_w": 1631,
+    "orig_h": 874,
+    "bytes_orig": 2338053,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/bff067b6-480.webp",
+        "w": 480,
+        "h": 257,
+        "bytes": 29352
+      },
+      "960": {
+        "path": "img/optimized/projects/bff067b6-960.webp",
+        "w": 960,
+        "h": 514,
+        "bytes": 84202
+      },
+      "1631": {
+        "path": "img/optimized/projects/bff067b6-1631.webp",
+        "w": 1631,
+        "h": 874,
+        "bytes": 168460
+      }
+    }
+  },
+  "img/projects/c0c69c9a-paper35bdf1.png": {
+    "orig_w": 1933,
+    "orig_h": 883,
+    "bytes_orig": 805845,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/c0c69c9a-paper35bdf1-480.webp",
+        "w": 480,
+        "h": 219,
+        "bytes": 27054
+      },
+      "960": {
+        "path": "img/optimized/projects/c0c69c9a-paper35bdf1-960.webp",
+        "w": 960,
+        "h": 439,
+        "bytes": 75832
+      },
+      "1920": {
+        "path": "img/optimized/projects/c0c69c9a-paper35bdf1-1920.webp",
+        "w": 1920,
+        "h": 877,
+        "bytes": 180930
+      },
+      "1933": {
+        "path": "img/optimized/projects/c0c69c9a-paper35bdf1-1933.webp",
+        "w": 1933,
+        "h": 883,
+        "bytes": 185954
+      }
+    }
+  },
+  "img/projects/c0c69c9a.png": {
+    "orig_w": 1921,
+    "orig_h": 818,
+    "bytes_orig": 462357,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/c0c69c9a-480.webp",
+        "w": 480,
+        "h": 204,
+        "bytes": 22158
+      },
+      "960": {
+        "path": "img/optimized/projects/c0c69c9a-960.webp",
+        "w": 960,
+        "h": 409,
+        "bytes": 59200
+      },
+      "1920": {
+        "path": "img/optimized/projects/c0c69c9a-1920.webp",
+        "w": 1920,
+        "h": 818,
+        "bytes": 138554
+      },
+      "1921": {
+        "path": "img/optimized/projects/c0c69c9a-1921.webp",
+        "w": 1921,
+        "h": 818,
+        "bytes": 139252
+      }
+    }
+  },
+  "img/research/087a93f7.png": {
+    "orig_w": 1672,
+    "orig_h": 941,
+    "bytes_orig": 2497855,
+    "variants": {
+      "480": {
+        "path": "img/optimized/research/087a93f7-480.webp",
+        "w": 480,
+        "h": 270,
+        "bytes": 36922
+      },
+      "960": {
+        "path": "img/optimized/research/087a93f7-960.webp",
+        "w": 960,
+        "h": 540,
+        "bytes": 120082
+      },
+      "1672": {
+        "path": "img/optimized/research/087a93f7-1672.webp",
+        "w": 1672,
+        "h": 941,
+        "bytes": 278402
+      }
+    }
+  },
+  "img/research/12411cab.png": {
+    "orig_w": 1672,
+    "orig_h": 941,
+    "bytes_orig": 2012616,
+    "variants": {
+      "480": {
+        "path": "img/optimized/research/12411cab-480.webp",
+        "w": 480,
+        "h": 270,
+        "bytes": 29930
+      },
+      "960": {
+        "path": "img/optimized/research/12411cab-960.webp",
+        "w": 960,
+        "h": 540,
+        "bytes": 79296
+      },
+      "1672": {
+        "path": "img/optimized/research/12411cab-1672.webp",
+        "w": 1672,
+        "h": 941,
+        "bytes": 167688
+      }
+    }
+  },
+  "img/research/3ddb250a.png": {
+    "orig_w": 1672,
+    "orig_h": 941,
+    "bytes_orig": 2359544,
+    "variants": {
+      "480": {
+        "path": "img/optimized/research/3ddb250a-480.webp",
+        "w": 480,
+        "h": 270,
+        "bytes": 38556
+      },
+      "960": {
+        "path": "img/optimized/research/3ddb250a-960.webp",
+        "w": 960,
+        "h": 540,
+        "bytes": 118900
+      },
+      "1672": {
+        "path": "img/optimized/research/3ddb250a-1672.webp",
+        "w": 1672,
+        "h": 941,
+        "bytes": 262284
+      }
+    }
+  },
+  "img/research/f024f2e5.png": {
+    "orig_w": 1672,
+    "orig_h": 941,
+    "bytes_orig": 1985852,
+    "variants": {
+      "480": {
+        "path": "img/optimized/research/f024f2e5-480.webp",
+        "w": 480,
+        "h": 270,
+        "bytes": 33798
+      },
+      "960": {
+        "path": "img/optimized/research/f024f2e5-960.webp",
+        "w": 960,
+        "h": 540,
+        "bytes": 95370
+      },
+      "1672": {
+        "path": "img/optimized/research/f024f2e5-1672.webp",
+        "w": 1672,
+        "h": 941,
+        "bytes": 198830
+      }
+    }
+  },
+  "img/team/026e4137.jpg": {
+    "orig_w": 689,
+    "orig_h": 1024,
+    "bytes_orig": 459334,
+    "variants": {
+      "480": {
+        "path": "img/optimized/team/026e4137-480.webp",
+        "w": 480,
+        "h": 713,
+        "bytes": 21380
+      },
+      "689": {
+        "path": "img/optimized/team/026e4137-689.webp",
+        "w": 689,
+        "h": 1024,
+        "bytes": 36268
+      }
+    }
+  },
+  "img/team/19a5a83e.png": {
+    "orig_w": 218,
+    "orig_h": 266,
+    "bytes_orig": 92404,
+    "variants": {
+      "218": {
+        "path": "img/optimized/team/19a5a83e-218.webp",
+        "w": 218,
+        "h": 266,
+        "bytes": 4286
+      }
+    }
+  },
+  "img/team/29078436.png": {
+    "orig_w": 404,
+    "orig_h": 465,
+    "bytes_orig": 211401,
+    "variants": {
+      "404": {
+        "path": "img/optimized/team/29078436-404.webp",
+        "w": 404,
+        "h": 465,
+        "bytes": 18998
+      }
+    }
+  },
+  "img/team/2c2ed08c.jpg": {
+    "orig_w": 724,
+    "orig_h": 1083,
+    "bytes_orig": 191510,
+    "variants": {
+      "480": {
+        "path": "img/optimized/team/2c2ed08c-480.webp",
+        "w": 480,
+        "h": 718,
+        "bytes": 13788
+      },
+      "724": {
+        "path": "img/optimized/team/2c2ed08c-724.webp",
+        "w": 724,
+        "h": 1083,
+        "bytes": 21686
+      }
+    }
+  },
+  "img/team/3aee218d.png": {
+    "orig_w": 166,
+    "orig_h": 181,
+    "bytes_orig": 58136,
+    "variants": {
+      "166": {
+        "path": "img/optimized/team/3aee218d-166.webp",
+        "w": 166,
+        "h": 181,
+        "bytes": 5488
+      }
+    }
+  },
+  "img/team/60d52d8e.jpg": {
+    "orig_w": 454,
+    "orig_h": 602,
+    "bytes_orig": 35698,
+    "variants": {
+      "454": {
+        "path": "img/optimized/team/60d52d8e-454.webp",
+        "w": 454,
+        "h": 602,
+        "bytes": 14790
+      }
+    }
+  },
+  "img/team/74735a12.jpg": {
+    "orig_w": 550,
+    "orig_h": 824,
+    "bytes_orig": 53741,
+    "variants": {
+      "480": {
+        "path": "img/optimized/team/74735a12-480.webp",
+        "w": 480,
+        "h": 719,
+        "bytes": 8566
+      },
+      "550": {
+        "path": "img/optimized/team/74735a12-550.webp",
+        "w": 550,
+        "h": 824,
+        "bytes": 10806
+      }
+    }
+  },
+  "img/team/8d975857.png": {
+    "orig_w": 147,
+    "orig_h": 161,
+    "bytes_orig": 62662,
+    "variants": {
+      "147": {
+        "path": "img/optimized/team/8d975857-147.webp",
+        "w": 147,
+        "h": 161,
+        "bytes": 6842
+      }
+    }
+  },
+  "img/team/a5c51a5b.jpg": {
+    "orig_w": 1152,
+    "orig_h": 1614,
+    "bytes_orig": 242956,
+    "variants": {
+      "480": {
+        "path": "img/optimized/team/a5c51a5b-480.webp",
+        "w": 480,
+        "h": 672,
+        "bytes": 34448
+      },
+      "960": {
+        "path": "img/optimized/team/a5c51a5b-960.webp",
+        "w": 960,
+        "h": 1345,
+        "bytes": 92160
+      },
+      "1152": {
+        "path": "img/optimized/team/a5c51a5b-1152.webp",
+        "w": 1152,
+        "h": 1614,
+        "bytes": 117010
+      }
+    }
+  },
+  "img/team/abf7cb30.jpg": {
+    "orig_w": 571,
+    "orig_h": 800,
+    "bytes_orig": 196746,
+    "variants": {
+      "480": {
+        "path": "img/optimized/team/abf7cb30-480.webp",
+        "w": 480,
+        "h": 673,
+        "bytes": 18226
+      },
+      "571": {
+        "path": "img/optimized/team/abf7cb30-571.webp",
+        "w": 571,
+        "h": 800,
+        "bytes": 23606
+      }
+    }
+  },
+  "img/team/ba013c2e.png": {
+    "orig_w": 381,
+    "orig_h": 362,
+    "bytes_orig": 131398,
+    "variants": {
+      "381": {
+        "path": "img/optimized/team/ba013c2e-381.webp",
+        "w": 381,
+        "h": 362,
+        "bytes": 6882
+      }
+    }
+  },
+  "img/team/ce1f2c13.jpg": {
+    "orig_w": 1024,
+    "orig_h": 1250,
+    "bytes_orig": 36815,
+    "variants": {
+      "480": {
+        "path": "img/optimized/team/ce1f2c13-480.webp",
+        "w": 480,
+        "h": 586,
+        "bytes": 11286
+      },
+      "960": {
+        "path": "img/optimized/team/ce1f2c13-960.webp",
+        "w": 960,
+        "h": 1172,
+        "bytes": 32010
+      },
+      "1024": {
+        "path": "img/optimized/team/ce1f2c13-1024.webp",
+        "w": 1024,
+        "h": 1250,
+        "bytes": 32594
+      }
+    }
+  },
+  "img/team/d0652713.jpg": {
+    "orig_w": 120,
+    "orig_h": 160,
+    "bytes_orig": 6444,
+    "variants": {
+      "120": {
+        "path": "img/optimized/team/d0652713-120.webp",
+        "w": 120,
+        "h": 160,
+        "bytes": 2128
+      }
+    }
+  },
+  "img/team/e53f2383.jpg": {
+    "orig_w": 214,
+    "orig_h": 279,
+    "bytes_orig": 49580,
+    "variants": {
+      "214": {
+        "path": "img/optimized/team/e53f2383-214.webp",
+        "w": 214,
+        "h": 279,
+        "bytes": 4116
+      }
+    }
+  },
+  "img/team/gallery/228bbcdc.jpg": {
+    "orig_w": 5212,
+    "orig_h": 3475,
+    "bytes_orig": 5036780,
+    "variants": {
+      "480": {
+        "path": "img/optimized/team/gallery/228bbcdc-480.webp",
+        "w": 480,
+        "h": 320,
+        "bytes": 30588
+      },
+      "960": {
+        "path": "img/optimized/team/gallery/228bbcdc-960.webp",
+        "w": 960,
+        "h": 640,
+        "bytes": 91844
+      },
+      "1920": {
+        "path": "img/optimized/team/gallery/228bbcdc-1920.webp",
+        "w": 1920,
+        "h": 1280,
+        "bytes": 303468
+      },
+      "5212": {
+        "path": "img/optimized/team/gallery/228bbcdc-5212.webp",
+        "w": 5212,
+        "h": 3475,
+        "bytes": 1724782
+      }
+    }
+  },
+  "img/team/gallery/3b7ca46e.png": {
+    "orig_w": 4032,
+    "orig_h": 3024,
+    "bytes_orig": 21586125,
+    "variants": {
+      "480": {
+        "path": "img/optimized/team/gallery/3b7ca46e-480.webp",
+        "w": 480,
+        "h": 360,
+        "bytes": 50716
+      },
+      "960": {
+        "path": "img/optimized/team/gallery/3b7ca46e-960.webp",
+        "w": 960,
+        "h": 720,
+        "bytes": 165844
+      },
+      "1920": {
+        "path": "img/optimized/team/gallery/3b7ca46e-1920.webp",
+        "w": 1920,
+        "h": 1440,
+        "bytes": 543620
+      },
+      "4032": {
+        "path": "img/optimized/team/gallery/3b7ca46e-4032.webp",
+        "w": 4032,
+        "h": 3024,
+        "bytes": 1566256
+      }
+    }
+  },
+  "img/team/gallery/3bffc9bf.jpg": {
+    "orig_w": 4096,
+    "orig_h": 2304,
+    "bytes_orig": 5770439,
+    "variants": {
+      "480": {
+        "path": "img/optimized/team/gallery/3bffc9bf-480.webp",
+        "w": 480,
+        "h": 270,
+        "bytes": 40074
+      },
+      "960": {
+        "path": "img/optimized/team/gallery/3bffc9bf-960.webp",
+        "w": 960,
+        "h": 540,
+        "bytes": 148480
+      },
+      "1920": {
+        "path": "img/optimized/team/gallery/3bffc9bf-1920.webp",
+        "w": 1920,
+        "h": 1080,
+        "bytes": 566570
+      },
+      "4096": {
+        "path": "img/optimized/team/gallery/3bffc9bf-4096.webp",
+        "w": 4096,
+        "h": 2304,
+        "bytes": 1578246
+      }
+    }
+  },
+  "img/team/gallery/aa9c899d.jpg": {
+    "orig_w": 5212,
+    "orig_h": 3475,
+    "bytes_orig": 4727022,
+    "variants": {
+      "480": {
+        "path": "img/optimized/team/gallery/aa9c899d-480.webp",
+        "w": 480,
+        "h": 320,
+        "bytes": 28770
+      },
+      "960": {
+        "path": "img/optimized/team/gallery/aa9c899d-960.webp",
+        "w": 960,
+        "h": 640,
+        "bytes": 85472
+      },
+      "1920": {
+        "path": "img/optimized/team/gallery/aa9c899d-1920.webp",
+        "w": 1920,
+        "h": 1280,
+        "bytes": 283348
+      },
+      "5212": {
+        "path": "img/optimized/team/gallery/aa9c899d-5212.webp",
+        "w": 5212,
+        "h": 3475,
+        "bytes": 1573064
+      }
+    }
+  },
+  "img/team/gallery/da1710d9.jpg": {
+    "orig_w": 4032,
+    "orig_h": 3024,
+    "bytes_orig": 3413315,
+    "variants": {
+      "480": {
+        "path": "img/optimized/team/gallery/da1710d9-480.webp",
+        "w": 480,
+        "h": 360,
+        "bytes": 27766
+      },
+      "960": {
+        "path": "img/optimized/team/gallery/da1710d9-960.webp",
+        "w": 960,
+        "h": 720,
+        "bytes": 80014
+      },
+      "1920": {
+        "path": "img/optimized/team/gallery/da1710d9-1920.webp",
+        "w": 1920,
+        "h": 1440,
+        "bytes": 253010
+      },
+      "4032": {
+        "path": "img/optimized/team/gallery/da1710d9-4032.webp",
+        "w": 4032,
+        "h": 3024,
+        "bytes": 748150
+      }
+    }
+  }
+}

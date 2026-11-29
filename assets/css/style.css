@@ -83,6 +83,7 @@ body {
 img {
   max-width: 100%;
   display: block;
+  height: auto;
 }
 
 a {
@@ -798,6 +799,15 @@ a.card h3 {
   align-items: center;
   gap: 10px;
   flex-wrap: wrap;
+}
+
+.thesis__idx {
+  flex: none;
+  min-width: 24px;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-3);
+  font-variant-numeric: tabular-nums;
 }
 
 .thesis__degree {

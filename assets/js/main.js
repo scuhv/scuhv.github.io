@@ -45,7 +45,7 @@
     zoomBox = document.createElement("div");
     zoomBox.className = "zoom";
     var big = document.createElement("img");
-    big.src = img.currentSrc || img.src;
+    big.src = img.getAttribute("data-full") || img.currentSrc || img.src;
     big.alt = img.alt || "";
     zoomBox.appendChild(big);
     zoomBox.addEventListener("click", closeZoom);
@@ -125,16 +125,33 @@
   var viewerBox = null;    // 看图弹窗
   var viewerState = null;  // { images, index, img, count, rail }
 
+  // 底部导航条只显示小图：取 srcset 里最小的一档，避免为缩略图去下载原图
+  function pickThumb(im) {
+    var srcset = im.getAttribute("srcset") || "";
+    var best = "";
+    var bestW = Infinity;
+    srcset.split(",").forEach(function (part) {
+      var seg = part.trim().split(/\s+/);
+      var w = parseFloat(seg[1]) || 0;
+      if (seg[0] && w > 0 && w < bestW) {
+        bestW = w;
+        best = seg[0];
+      }
+    });
+    return best || im.getAttribute("src") || im.currentSrc || "";
+  }
+
   function gallerySources(trigger) {
     var card = trigger.closest(".hw-card");
     var box = card ? card.querySelector(".hw-card__gallery") : null;
     var list = [];
     if (box) {
       Array.prototype.forEach.call(box.querySelectorAll("img"), function (im) {
-        var src = im.currentSrc || im.getAttribute("src");
+        var src = im.getAttribute("data-full") || im.currentSrc || im.getAttribute("src");
         if (src) {
           list.push({
             src: src,
+            thumb: pickThumb(im) || src,
             alt: im.alt || "",
             caption: (im.getAttribute("data-caption") || "").trim()
           });
@@ -143,8 +160,8 @@
     }
     if (!list.length) {
       var cover = trigger.querySelector("img") || trigger;
-      var src = cover.currentSrc || cover.getAttribute("src");
-      if (src) list.push({ src: src, alt: cover.alt || "" });
+      var src = cover.getAttribute("data-full") || cover.currentSrc || cover.getAttribute("src");
+      if (src) list.push({ src: src, thumb: pickThumb(cover) || src, alt: cover.alt || "" });
     }
     return list;
   }
@@ -207,9 +224,10 @@
       btn.className = "viewer__thumb";
       btn.setAttribute("aria-label", "查看第 " + (i + 1) + " 张");
       var thumb = document.createElement("img");
-      thumb.src = im.src;
+      thumb.src = im.thumb || im.src;
       thumb.alt = "";
       thumb.loading = "lazy";
+      thumb.decoding = "async";
       btn.appendChild(thumb);
       btn.addEventListener("click", function (ev) {
         ev.stopPropagation();
@@ -794,7 +812,12 @@
           !state.q || pub.textContent.toLowerCase().indexOf(state.q) !== -1;
         var show = matchType && matchText;
         pub.hidden = !show;
-        if (show) visible += 1;
+        if (show) {
+          visible += 1;
+          // 搜索/筛选后按可见顺序重新编号（01、02…）；清空条件后自然回到全局编号
+          var idxEl = pub.querySelector(".pub__idx");
+          if (idxEl) idxEl.textContent = (visible < 10 ? "0" : "") + visible;
+        }
       });
 
       Array.prototype.slice

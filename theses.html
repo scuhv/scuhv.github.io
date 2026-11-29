@@ -7,9 +7,9 @@
 <meta name="description" content="硕博学位论文：题目、研究方向、指导教师、毕业时间、论文查看与下载。">
 <meta name="robots" content="noindex,nofollow">
 <script src="assets/js/hv-gate-config.js?v=8a95ed1c"></script>
-<script src="assets/js/hv-gate.js?v=1794848698"></script>
+<script src="assets/js/hv-gate.js?v=1795927747"></script>
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/style.css?v=1794848698">
+<link rel="stylesheet" href="assets/css/style.css?v=1795927747">
 <style>
 /* 后台「作者加粗名单」里自定义的字体颜色（论文 / 专利） */
 .pub__authors strong,
@@ -80,6 +80,7 @@
 
         <article class="thesis" data-degree="博士">
           <div class="thesis__row">
+            <span class="thesis__idx">01</span>
             <span class="thesis__degree">博士</span>
             <span class="thesis__author">黄靖涛：</span>
             <h3 class="thesis__title">高压 XLPE 电缆阻水缓冲层缺陷的特征参量变化特性及机理研究</h3>
@@ -102,6 +103,7 @@
 
         <article class="thesis" data-degree="博士">
           <div class="thesis__row">
+            <span class="thesis__idx">02</span>
             <span class="thesis__degree">博士</span>
             <span class="thesis__author">孔佳民：</span>
             <h3 class="thesis__title">高压 XLPE 电缆的劣化产气特性及状态诊断方法研究</h3>
@@ -140,7 +142,12 @@
     items.forEach(function (el) {
       var show = !q || el.textContent.toLowerCase().indexOf(q) !== -1;
       el.hidden = !show;
-      if (show) visible += 1;
+      if (show) {
+        visible += 1;
+        // 搜索结果按可见顺序重新编号（01、02…），清空后回到全局编号
+        var idxEl = el.querySelector(".thesis__idx");
+        if (idxEl) idxEl.textContent = (visible < 10 ? "0" : "") + visible;
+      }
     });
     if (emptyTip) emptyTip.hidden = visible > 0;
   });
@@ -155,6 +162,6 @@
   </main>
 </div>
 
-<script src="assets/js/main.js?v=1794848698"></script>
+<script src="assets/js/main.js?v=1795927747"></script>
 </body>
 </html>

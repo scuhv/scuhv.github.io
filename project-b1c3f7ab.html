@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HV Lab · 2. 高压电缆逸出气体分析（EGA, Evolved Gas Analysis）</title>
+<meta name="description" content="高压电缆逸出气体分析是一种基于特征气体检测的预防性诊断技术，其核心逻辑是通过捕捉电缆内部缺陷（尤其是缓冲层烧蚀和接头放电）在劣化过程中释放的特定气体组分，来反推故障类型与严重程度。在缓冲层烧蚀场景中，电化学腐蚀阶段主要产生氢气与甲烷，进入烧">
+<meta name="robots" content="noindex,nofollow">
+<script src="assets/js/hv-gate-config.js?v=8a95ed1c"></script>
+<script src="assets/js/hv-gate.js?v=1795927747"></script>
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css?v=1795927747">
+<style>
+/* 后台「作者加粗名单」里自定义的字体颜色（论文 / 专利） */
+.pub__authors strong,
+.pub__authors .au--self,
+.patent__authors strong {
+  color: #a72bbf;
+}
+</style>
+</head>
+<body class="page-project">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem("theme");
+      if (t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    } catch (e) {}
+  })();
+</script>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="index.html"><img class="brand__mark brand__mark--img" src="assets/img/brand-mark.svg" alt="HV Lab">HV Lab</a>
+    <nav class="topnav" aria-label="主导航">
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="team.html">Team</a>
+      <a href="projects.html" class="is-active">Projects</a>
+      <a href="resources.html">Resources</a>
+      <a href="blogs.html">Blogs</a>
+      <a href="join.html">Join Us</a>
+    </nav>
+    <button class="theme" id="themeToggle" type="button" aria-label="切换深浅色模式" title="切换深浅色模式">
+      <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"></path></svg>
+    </button>
+  </div>
+</header>
+
+<div class="layout layout--single">
+
+  <!-- ================= 侧边栏 ================= -->
+
+  <!-- ================= 正文 ================= -->
+  <main class="main">
+    <nav class="proj-tabs" aria-label="项目分类">
+      <a class="proj-tab is-on" href="projects.html#algo" data-tab="algo" aria-current="page">算法研究<em>Algorithms</em></a>
+      <a class="proj-tab" href="projects.html#hardware" data-tab="hardware">硬件开发<em>Hardware</em></a>
+      <a class="proj-tab" href="projects.html#oss" data-tab="oss">软件平台<em>Open Source</em></a>
+    </nav>
+    <header class="page-head">
+      <h1>2. 高压电缆逸出气体分析（EGA, Evolved Gas Analysis）</h1>
+    </header>
+
+
+    <figure class="proj-figure">
+      <img src="assets/img/optimized/projects/b1c3f7ab-960.webp" srcset="assets/img/optimized/projects/b1c3f7ab-480.webp 480w, assets/img/optimized/projects/b1c3f7ab-960.webp 960w, assets/img/optimized/projects/b1c3f7ab-1645.webp 1645w" sizes="(max-width: 720px) 92vw, 960px" width="960" height="436" decoding="async" alt="2. 高压电缆逸出气体分析（EGA, Evolved Gas Analysis）" data-zoom title="点击查看大图" data-full="assets/img/optimized/projects/b1c3f7ab-1645.webp" loading="lazy">
+    </figure>
+    <div class="proj-lead"><p>高压电缆逸出气体分析是一种基于特征气体检测的预防性诊断技术，其核心逻辑是通过捕捉电缆内部缺陷（尤其是缓冲层烧蚀和接头放电）在劣化过程中释放的特定气体组分，来反推故障类型与严重程度。在缓冲层烧蚀场景中，电化学腐蚀阶段主要产生氢气与甲烷，进入烧蚀阶段后还会额外生成乙烷、乙烯、乙炔及一氧化碳，其中一氧化碳被视为涉及固体绝缘材料分解的关键证据，而烃类气体则作为辅助判据。</p></div>
+
+    <p class="proj-back"><a href="projects.html">← Back to Projects</a></p>
+    <div class="proj-body"><div class="paper"><figure class="paper__fig"><img src="assets/img/optimized/projects/b1c3f7ab-paper546016-960.webp" srcset="assets/img/optimized/projects/b1c3f7ab-paper546016-480.webp 480w, assets/img/optimized/projects/b1c3f7ab-paper546016-960.webp 960w, assets/img/optimized/projects/b1c3f7ab-paper546016-1488.webp 1488w" sizes="(max-width: 720px) 92vw, 960px" width="960" height="522" decoding="async" alt="实验室气体分析相关设备" data-zoom title="点击查看大图" data-full="assets/img/optimized/projects/b1c3f7ab-paper546016-1488.webp" loading="lazy"></figure><div class="paper__body">
+<p class="paper__title">实验室气体分析相关设备</p>
+<p class="paper__abs"><strong>(1) 红外光谱气体分析平台</strong>：基于傅里叶变换红外光谱技术，通过分析气体分子对红外光的特征吸收来定性定量，在电缆缓冲层烧蚀气体检测中具备快速、灵敏、非破坏性的优势，对甲烷、乙烷、乙烯的检测相对误差可控制在百分之九以内，检测周期小于十五秒。</p>
+<p class="paper__abs"><strong>(2) 气相色谱仪分析平台</strong>：利用色谱柱对混合气体进行分离后依次检测，是实验室精确定量电缆缺陷产气组分（如氢气、一氧化碳、低分子烃类）的经典手段，但分析周期较长、操作流程复杂，难以直接用于现场在线监测。</p>
+<p class="paper__abs"><strong>(3) 气相色谱-质谱联用(GC-MS)平台</strong>：将色谱的高效分离能力与质谱的精确鉴定能力相结合，适用于电缆材料热分解产物的复杂组分定性与结构确认，在高压电缆绝缘层及缓冲层热故障的定量产气特性研究中发挥关键作用。</p>
+<p class="paper__abs"><strong>(4) 激光拉曼气体法分析平台</strong>：基于激光拉曼散射原理，不同气体分子产生特征拉曼指纹光谱，可实现多组分气体的同步、快速、无损检测，且无需载气耗材，在电力设备气体分析领域具有在线监测的应用潜力。</p>
+</div></div></div>
+
+    <footer class="foot">
+      <span class="foot__owner">© <span class="js-year">2026</span> Qiang Liu · 保留所有权利</span>
+      <span><a href="index.html">返回主页</a> · <a href="login.html?logout=1">退出登录</a></span>
+    </footer>
+
+  </main>
+</div>
+
+<script src="assets/js/main.js?v=1795927747"></script>
+</body>
+</html>
