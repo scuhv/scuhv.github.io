@@ -262,6 +262,237 @@
       }
     }
   },
+  "img/hardware/0ca09dff-1.png": {
+    "orig_w": 1420,
+    "orig_h": 971,
+    "bytes_orig": 961382,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/0ca09dff-1-480.webp",
+        "w": 480,
+        "h": 328,
+        "bytes": 32662
+      },
+      "960": {
+        "path": "img/optimized/hardware/0ca09dff-1-960.webp",
+        "w": 960,
+        "h": 656,
+        "bytes": 82546
+      },
+      "1420": {
+        "path": "img/optimized/hardware/0ca09dff-1-1420.webp",
+        "w": 1420,
+        "h": 971,
+        "bytes": 127060
+      }
+    }
+  },
+  "img/hardware/0ca09dff-2.jpg": {
+    "orig_w": 1440,
+    "orig_h": 810,
+    "bytes_orig": 557650,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/0ca09dff-2-480.webp",
+        "w": 480,
+        "h": 270,
+        "bytes": 19798
+      },
+      "960": {
+        "path": "img/optimized/hardware/0ca09dff-2-960.webp",
+        "w": 960,
+        "h": 540,
+        "bytes": 48656
+      },
+      "1440": {
+        "path": "img/optimized/hardware/0ca09dff-2-1440.webp",
+        "w": 1440,
+        "h": 810,
+        "bytes": 77918
+      }
+    }
+  },
+  "img/hardware/0ca09dff-3.jpg": {
+    "orig_w": 4586,
+    "orig_h": 3034,
+    "bytes_orig": 3306366,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/0ca09dff-3-480.webp",
+        "w": 480,
+        "h": 318,
+        "bytes": 8644
+      },
+      "960": {
+        "path": "img/optimized/hardware/0ca09dff-3-960.webp",
+        "w": 960,
+        "h": 635,
+        "bytes": 27270
+      },
+      "1920": {
+        "path": "img/optimized/hardware/0ca09dff-3-1920.webp",
+        "w": 1920,
+        "h": 1270,
+        "bytes": 120706
+      },
+      "4586": {
+        "path": "img/optimized/hardware/0ca09dff-3-4586.webp",
+        "w": 4586,
+        "h": 3034,
+        "bytes": 795470
+      }
+    }
+  },
+  "img/hardware/0ca09dff-4.jpg": {
+    "orig_w": 1703,
+    "orig_h": 1095,
+    "bytes_orig": 213594,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/0ca09dff-4-480.webp",
+        "w": 480,
+        "h": 309,
+        "bytes": 7996
+      },
+      "960": {
+        "path": "img/optimized/hardware/0ca09dff-4-960.webp",
+        "w": 960,
+        "h": 617,
+        "bytes": 22772
+      },
+      "1703": {
+        "path": "img/optimized/hardware/0ca09dff-4-1703.webp",
+        "w": 1703,
+        "h": 1095,
+        "bytes": 59028
+      }
+    }
+  },
+  "img/hardware/0ca09dff-5.jpg": {
+    "orig_w": 4574,
+    "orig_h": 2987,
+    "bytes_orig": 3173963,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/0ca09dff-5-480.webp",
+        "w": 480,
+        "h": 313,
+        "bytes": 9202
+      },
+      "960": {
+        "path": "img/optimized/hardware/0ca09dff-5-960.webp",
+        "w": 960,
+        "h": 627,
+        "bytes": 24358
+      },
+      "1920": {
+        "path": "img/optimized/hardware/0ca09dff-5-1920.webp",
+        "w": 1920,
+        "h": 1254,
+        "bytes": 96784
+      },
+      "4574": {
+        "path": "img/optimized/hardware/0ca09dff-5-4574.webp",
+        "w": 4574,
+        "h": 2987,
+        "bytes": 759712
+      }
+    }
+  },
+  "img/hardware/0ca09dff-6.jpg": {
+    "orig_w": 810,
+    "orig_h": 1440,
+    "bytes_orig": 336145,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/0ca09dff-6-480.webp",
+        "w": 480,
+        "h": 853,
+        "bytes": 16068
+      },
+      "810": {
+        "path": "img/optimized/hardware/0ca09dff-6-810.webp",
+        "w": 810,
+        "h": 1440,
+        "bytes": 31056
+      }
+    }
+  },
+  "img/hardware/0ca09dff-7.jpg": {
+    "orig_w": 1612,
+    "orig_h": 933,
+    "bytes_orig": 276951,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/0ca09dff-7-480.webp",
+        "w": 480,
+        "h": 278,
+        "bytes": 14864
+      },
+      "960": {
+        "path": "img/optimized/hardware/0ca09dff-7-960.webp",
+        "w": 960,
+        "h": 556,
+        "bytes": 40658
+      },
+      "1612": {
+        "path": "img/optimized/hardware/0ca09dff-7-1612.webp",
+        "w": 1612,
+        "h": 933,
+        "bytes": 90816
+      }
+    }
+  },
+  "img/hardware/0ca09dff-8.jpg": {
+    "orig_w": 1700,
+    "orig_h": 1280,
+    "bytes_orig": 163323,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/0ca09dff-8-480.webp",
+        "w": 480,
+        "h": 361,
+        "bytes": 23490
+      },
+      "960": {
+        "path": "img/optimized/hardware/0ca09dff-8-960.webp",
+        "w": 960,
+        "h": 723,
+        "bytes": 65864
+      },
+      "1700": {
+        "path": "img/optimized/hardware/0ca09dff-8-1700.webp",
+        "w": 1700,
+        "h": 1280,
+        "bytes": 147546
+      }
+    }
+  },
+  "img/hardware/0ca09dff-9.jpg": {
+    "orig_w": 1609,
+    "orig_h": 1062,
+    "bytes_orig": 245563,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/0ca09dff-9-480.webp",
+        "w": 480,
+        "h": 317,
+        "bytes": 13634
+      },
+      "960": {
+        "path": "img/optimized/hardware/0ca09dff-9-960.webp",
+        "w": 960,
+        "h": 634,
+        "bytes": 36476
+      },
+      "1609": {
+        "path": "img/optimized/hardware/0ca09dff-9-1609.webp",
+        "w": 1609,
+        "h": 1062,
+        "bytes": 79438
+      }
+    }
+  },
   "img/hardware/3b87cfe4-2.jpg": {
     "orig_w": 4624,
     "orig_h": 3468,
@@ -557,262 +788,6 @@
         "w": 4348,
         "h": 3208,
         "bytes": 621752
-      }
-    }
-  },
-  "img/hardware/82bbcbd3-1.jpg": {
-    "orig_w": 810,
-    "orig_h": 1440,
-    "bytes_orig": 556579,
-    "variants": {
-      "480": {
-        "path": "img/optimized/hardware/82bbcbd3-1-480.webp",
-        "w": 480,
-        "h": 853,
-        "bytes": 43966
-      },
-      "810": {
-        "path": "img/optimized/hardware/82bbcbd3-1-810.webp",
-        "w": 810,
-        "h": 1440,
-        "bytes": 82110
-      }
-    }
-  },
-  "img/hardware/82bbcbd3-1.png": {
-    "orig_w": 1420,
-    "orig_h": 971,
-    "bytes_orig": 961382,
-    "variants": {
-      "480": {
-        "path": "img/optimized/hardware/82bbcbd3-1-480.webp",
-        "w": 480,
-        "h": 328,
-        "bytes": 32662
-      },
-      "960": {
-        "path": "img/optimized/hardware/82bbcbd3-1-960.webp",
-        "w": 960,
-        "h": 656,
-        "bytes": 82546
-      },
-      "1420": {
-        "path": "img/optimized/hardware/82bbcbd3-1-1420.webp",
-        "w": 1420,
-        "h": 971,
-        "bytes": 127060
-      }
-    }
-  },
-  "img/hardware/82bbcbd3-2.jpg": {
-    "orig_w": 4549,
-    "orig_h": 2772,
-    "bytes_orig": 2142438,
-    "variants": {
-      "480": {
-        "path": "img/optimized/hardware/82bbcbd3-2-480.webp",
-        "w": 480,
-        "h": 292,
-        "bytes": 8046
-      },
-      "960": {
-        "path": "img/optimized/hardware/82bbcbd3-2-960.webp",
-        "w": 960,
-        "h": 585,
-        "bytes": 30216
-      },
-      "1920": {
-        "path": "img/optimized/hardware/82bbcbd3-2-1920.webp",
-        "w": 1920,
-        "h": 1170,
-        "bytes": 137956
-      },
-      "4549": {
-        "path": "img/optimized/hardware/82bbcbd3-2-4549.webp",
-        "w": 4549,
-        "h": 2772,
-        "bytes": 584720
-      }
-    }
-  },
-  "img/hardware/82bbcbd3-3.jpg": {
-    "orig_w": 4586,
-    "orig_h": 3034,
-    "bytes_orig": 3306366,
-    "variants": {
-      "480": {
-        "path": "img/optimized/hardware/82bbcbd3-3-480.webp",
-        "w": 480,
-        "h": 318,
-        "bytes": 8644
-      },
-      "960": {
-        "path": "img/optimized/hardware/82bbcbd3-3-960.webp",
-        "w": 960,
-        "h": 635,
-        "bytes": 27270
-      },
-      "1920": {
-        "path": "img/optimized/hardware/82bbcbd3-3-1920.webp",
-        "w": 1920,
-        "h": 1270,
-        "bytes": 120706
-      },
-      "4586": {
-        "path": "img/optimized/hardware/82bbcbd3-3-4586.webp",
-        "w": 4586,
-        "h": 3034,
-        "bytes": 795470
-      }
-    }
-  },
-  "img/hardware/82bbcbd3-4.jpg": {
-    "orig_w": 1703,
-    "orig_h": 1095,
-    "bytes_orig": 213594,
-    "variants": {
-      "480": {
-        "path": "img/optimized/hardware/82bbcbd3-4-480.webp",
-        "w": 480,
-        "h": 309,
-        "bytes": 7996
-      },
-      "960": {
-        "path": "img/optimized/hardware/82bbcbd3-4-960.webp",
-        "w": 960,
-        "h": 617,
-        "bytes": 22772
-      },
-      "1703": {
-        "path": "img/optimized/hardware/82bbcbd3-4-1703.webp",
-        "w": 1703,
-        "h": 1095,
-        "bytes": 59028
-      }
-    }
-  },
-  "img/hardware/82bbcbd3-5.jpg": {
-    "orig_w": 4574,
-    "orig_h": 2987,
-    "bytes_orig": 3173963,
-    "variants": {
-      "480": {
-        "path": "img/optimized/hardware/82bbcbd3-5-480.webp",
-        "w": 480,
-        "h": 313,
-        "bytes": 9202
-      },
-      "960": {
-        "path": "img/optimized/hardware/82bbcbd3-5-960.webp",
-        "w": 960,
-        "h": 627,
-        "bytes": 24358
-      },
-      "1920": {
-        "path": "img/optimized/hardware/82bbcbd3-5-1920.webp",
-        "w": 1920,
-        "h": 1254,
-        "bytes": 96784
-      },
-      "4574": {
-        "path": "img/optimized/hardware/82bbcbd3-5-4574.webp",
-        "w": 4574,
-        "h": 2987,
-        "bytes": 759712
-      }
-    }
-  },
-  "img/hardware/82bbcbd3-6.jpg": {
-    "orig_w": 810,
-    "orig_h": 1440,
-    "bytes_orig": 336145,
-    "variants": {
-      "480": {
-        "path": "img/optimized/hardware/82bbcbd3-6-480.webp",
-        "w": 480,
-        "h": 853,
-        "bytes": 16068
-      },
-      "810": {
-        "path": "img/optimized/hardware/82bbcbd3-6-810.webp",
-        "w": 810,
-        "h": 1440,
-        "bytes": 31056
-      }
-    }
-  },
-  "img/hardware/82bbcbd3-7.jpg": {
-    "orig_w": 1612,
-    "orig_h": 933,
-    "bytes_orig": 276951,
-    "variants": {
-      "480": {
-        "path": "img/optimized/hardware/82bbcbd3-7-480.webp",
-        "w": 480,
-        "h": 278,
-        "bytes": 14864
-      },
-      "960": {
-        "path": "img/optimized/hardware/82bbcbd3-7-960.webp",
-        "w": 960,
-        "h": 556,
-        "bytes": 40658
-      },
-      "1612": {
-        "path": "img/optimized/hardware/82bbcbd3-7-1612.webp",
-        "w": 1612,
-        "h": 933,
-        "bytes": 90816
-      }
-    }
-  },
-  "img/hardware/82bbcbd3-8.jpg": {
-    "orig_w": 1700,
-    "orig_h": 1280,
-    "bytes_orig": 163323,
-    "variants": {
-      "480": {
-        "path": "img/optimized/hardware/82bbcbd3-8-480.webp",
-        "w": 480,
-        "h": 361,
-        "bytes": 23490
-      },
-      "960": {
-        "path": "img/optimized/hardware/82bbcbd3-8-960.webp",
-        "w": 960,
-        "h": 723,
-        "bytes": 65864
-      },
-      "1700": {
-        "path": "img/optimized/hardware/82bbcbd3-8-1700.webp",
-        "w": 1700,
-        "h": 1280,
-        "bytes": 147546
-      }
-    }
-  },
-  "img/hardware/82bbcbd3-9.jpg": {
-    "orig_w": 1609,
-    "orig_h": 1062,
-    "bytes_orig": 245563,
-    "variants": {
-      "480": {
-        "path": "img/optimized/hardware/82bbcbd3-9-480.webp",
-        "w": 480,
-        "h": 317,
-        "bytes": 13634
-      },
-      "960": {
-        "path": "img/optimized/hardware/82bbcbd3-9-960.webp",
-        "w": 960,
-        "h": 634,
-        "bytes": 36476
-      },
-      "1609": {
-        "path": "img/optimized/hardware/82bbcbd3-9-1609.webp",
-        "w": 1609,
-        "h": 1062,
-        "bytes": 79438
       }
     }
   },
@@ -2229,6 +2204,324 @@
         "w": 4032,
         "h": 3024,
         "bytes": 748150
+      }
+    }
+  },
+  "img/hardware/0ca09dff-1.jpg": {
+    "orig_w": 4549,
+    "orig_h": 2772,
+    "bytes_orig": 2142438,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/0ca09dff-1-480.webp",
+        "w": 480,
+        "h": 292,
+        "bytes": 8046
+      },
+      "960": {
+        "path": "img/optimized/hardware/0ca09dff-1-960.webp",
+        "w": 960,
+        "h": 585,
+        "bytes": 30216
+      },
+      "1920": {
+        "path": "img/optimized/hardware/0ca09dff-1-1920.webp",
+        "w": 1920,
+        "h": 1170,
+        "bytes": 137956
+      },
+      "4549": {
+        "path": "img/optimized/hardware/0ca09dff-1-4549.webp",
+        "w": 4549,
+        "h": 2772,
+        "bytes": 584720
+      }
+    }
+  },
+  "img/hardware/4c9a6003-1.jpg": {
+    "orig_w": 4549,
+    "orig_h": 2772,
+    "bytes_orig": 2142438,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/4c9a6003-1-480.webp",
+        "w": 480,
+        "h": 292,
+        "bytes": 8046
+      },
+      "960": {
+        "path": "img/optimized/hardware/4c9a6003-1-960.webp",
+        "w": 960,
+        "h": 585,
+        "bytes": 30216
+      },
+      "1920": {
+        "path": "img/optimized/hardware/4c9a6003-1-1920.webp",
+        "w": 1920,
+        "h": 1170,
+        "bytes": 137956
+      },
+      "4549": {
+        "path": "img/optimized/hardware/4c9a6003-1-4549.webp",
+        "w": 4549,
+        "h": 2772,
+        "bytes": 584720
+      }
+    }
+  },
+  "img/hardware/82bbcbd3-1.jpg": {
+    "orig_w": 810,
+    "orig_h": 1440,
+    "bytes_orig": 556579,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/82bbcbd3-1-480.webp",
+        "w": 480,
+        "h": 853,
+        "bytes": 43966
+      },
+      "810": {
+        "path": "img/optimized/hardware/82bbcbd3-1-810.webp",
+        "w": 810,
+        "h": 1440,
+        "bytes": 82110
+      }
+    }
+  },
+  "img/hardware/82bbcbd3-1.png": {
+    "orig_w": 1420,
+    "orig_h": 971,
+    "bytes_orig": 961382,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/82bbcbd3-1-480.webp",
+        "w": 480,
+        "h": 328,
+        "bytes": 32662
+      },
+      "960": {
+        "path": "img/optimized/hardware/82bbcbd3-1-960.webp",
+        "w": 960,
+        "h": 656,
+        "bytes": 82546
+      },
+      "1420": {
+        "path": "img/optimized/hardware/82bbcbd3-1-1420.webp",
+        "w": 1420,
+        "h": 971,
+        "bytes": 127060
+      }
+    }
+  },
+  "img/hardware/82bbcbd3-2.jpg": {
+    "orig_w": 4549,
+    "orig_h": 2772,
+    "bytes_orig": 2142438,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/82bbcbd3-2-480.webp",
+        "w": 480,
+        "h": 292,
+        "bytes": 8046
+      },
+      "960": {
+        "path": "img/optimized/hardware/82bbcbd3-2-960.webp",
+        "w": 960,
+        "h": 585,
+        "bytes": 30216
+      },
+      "1920": {
+        "path": "img/optimized/hardware/82bbcbd3-2-1920.webp",
+        "w": 1920,
+        "h": 1170,
+        "bytes": 137956
+      },
+      "4549": {
+        "path": "img/optimized/hardware/82bbcbd3-2-4549.webp",
+        "w": 4549,
+        "h": 2772,
+        "bytes": 584720
+      }
+    }
+  },
+  "img/hardware/82bbcbd3-3.jpg": {
+    "orig_w": 4586,
+    "orig_h": 3034,
+    "bytes_orig": 3306366,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/82bbcbd3-3-480.webp",
+        "w": 480,
+        "h": 318,
+        "bytes": 8644
+      },
+      "960": {
+        "path": "img/optimized/hardware/82bbcbd3-3-960.webp",
+        "w": 960,
+        "h": 635,
+        "bytes": 27270
+      },
+      "1920": {
+        "path": "img/optimized/hardware/82bbcbd3-3-1920.webp",
+        "w": 1920,
+        "h": 1270,
+        "bytes": 120706
+      },
+      "4586": {
+        "path": "img/optimized/hardware/82bbcbd3-3-4586.webp",
+        "w": 4586,
+        "h": 3034,
+        "bytes": 795470
+      }
+    }
+  },
+  "img/hardware/82bbcbd3-4.jpg": {
+    "orig_w": 1703,
+    "orig_h": 1095,
+    "bytes_orig": 213594,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/82bbcbd3-4-480.webp",
+        "w": 480,
+        "h": 309,
+        "bytes": 7996
+      },
+      "960": {
+        "path": "img/optimized/hardware/82bbcbd3-4-960.webp",
+        "w": 960,
+        "h": 617,
+        "bytes": 22772
+      },
+      "1703": {
+        "path": "img/optimized/hardware/82bbcbd3-4-1703.webp",
+        "w": 1703,
+        "h": 1095,
+        "bytes": 59028
+      }
+    }
+  },
+  "img/hardware/82bbcbd3-5.jpg": {
+    "orig_w": 4574,
+    "orig_h": 2987,
+    "bytes_orig": 3173963,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/82bbcbd3-5-480.webp",
+        "w": 480,
+        "h": 313,
+        "bytes": 9202
+      },
+      "960": {
+        "path": "img/optimized/hardware/82bbcbd3-5-960.webp",
+        "w": 960,
+        "h": 627,
+        "bytes": 24358
+      },
+      "1920": {
+        "path": "img/optimized/hardware/82bbcbd3-5-1920.webp",
+        "w": 1920,
+        "h": 1254,
+        "bytes": 96784
+      },
+      "4574": {
+        "path": "img/optimized/hardware/82bbcbd3-5-4574.webp",
+        "w": 4574,
+        "h": 2987,
+        "bytes": 759712
+      }
+    }
+  },
+  "img/hardware/82bbcbd3-6.jpg": {
+    "orig_w": 810,
+    "orig_h": 1440,
+    "bytes_orig": 336145,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/82bbcbd3-6-480.webp",
+        "w": 480,
+        "h": 853,
+        "bytes": 16068
+      },
+      "810": {
+        "path": "img/optimized/hardware/82bbcbd3-6-810.webp",
+        "w": 810,
+        "h": 1440,
+        "bytes": 31056
+      }
+    }
+  },
+  "img/hardware/82bbcbd3-7.jpg": {
+    "orig_w": 1612,
+    "orig_h": 933,
+    "bytes_orig": 276951,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/82bbcbd3-7-480.webp",
+        "w": 480,
+        "h": 278,
+        "bytes": 14864
+      },
+      "960": {
+        "path": "img/optimized/hardware/82bbcbd3-7-960.webp",
+        "w": 960,
+        "h": 556,
+        "bytes": 40658
+      },
+      "1612": {
+        "path": "img/optimized/hardware/82bbcbd3-7-1612.webp",
+        "w": 1612,
+        "h": 933,
+        "bytes": 90816
+      }
+    }
+  },
+  "img/hardware/82bbcbd3-8.jpg": {
+    "orig_w": 1700,
+    "orig_h": 1280,
+    "bytes_orig": 163323,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/82bbcbd3-8-480.webp",
+        "w": 480,
+        "h": 361,
+        "bytes": 23490
+      },
+      "960": {
+        "path": "img/optimized/hardware/82bbcbd3-8-960.webp",
+        "w": 960,
+        "h": 723,
+        "bytes": 65864
+      },
+      "1700": {
+        "path": "img/optimized/hardware/82bbcbd3-8-1700.webp",
+        "w": 1700,
+        "h": 1280,
+        "bytes": 147546
+      }
+    }
+  },
+  "img/hardware/82bbcbd3-9.jpg": {
+    "orig_w": 1609,
+    "orig_h": 1062,
+    "bytes_orig": 245563,
+    "variants": {
+      "480": {
+        "path": "img/optimized/hardware/82bbcbd3-9-480.webp",
+        "w": 480,
+        "h": 317,
+        "bytes": 13634
+      },
+      "960": {
+        "path": "img/optimized/hardware/82bbcbd3-9-960.webp",
+        "w": 960,
+        "h": 634,
+        "bytes": 36476
+      },
+      "1609": {
+        "path": "img/optimized/hardware/82bbcbd3-9-1609.webp",
+        "w": 1609,
+        "h": 1062,
+        "bytes": 79438
       }
     }
   }
