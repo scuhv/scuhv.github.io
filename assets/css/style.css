@@ -1216,6 +1216,28 @@ html body .paper__links a[href][href] {
   background-image: none !important;
 }
 
+/* ④ 扩展把图标当成「兄弟节点」插在链接旁边：<a><img></a> / <span><svg></span> /
+   <i>…</i> 等。这些节点不带 .mini-link，所以上面的规则管不到。
+   论文行（.pub__row）和右侧操作区（.pub__side）里本来就只放本站自己的标题、
+   出处、mini-link 和中文条目的出处文字，其余节点一律不显示。
+   这样无论扩展插 <img>、<svg>、<span> 还是 <a>，都留不出图标。 */
+html body .pub__row > :not(.pub__title):not(.pub__venue):not(.pub__side),
+html body .pub__side > :not(.mini-link):not(.pub__cite):not(.badge) {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+/* ⑤ 项目详情页「论文 PDF · Paper」这一行同样只放本站自己的链接：
+   扩展塞进来的空 <a> 会被 .paper__links a 的按钮样式染成一块空蓝色方块，
+   非链接节点（img / svg / span / 自定义元素）也不该出现在这里，一并隐藏。 */
+html body .paper__links > :not(a),
+html body .paper__links > a:empty {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
 /* 论文行右侧 / 标题里被塞进来的图片类节点 */
 html body .pub__title > img,
 html body .pub__title > svg,

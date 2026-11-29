@@ -1125,7 +1125,58 @@
     return !text; // 纯空节点
   }
 
+  /* 论文行里被扩展插进来的兄弟节点：.pub__row / .pub__side 内只允许本站自己的
+     节点（标题、出处、mini-link、中文条目的 pub__cite），其余元素节点和非空白
+     文字节点（扩展有时直接塞 "↗" 之类的字符）全部清掉。 */
+  var PUB_BOXES = ".pub__row, .pub__side";
+  var ALLOW_ROW = ["pub__title", "pub__venue", "pub__side"];
+  var ALLOW_SIDE = ["mini-link", "pub__cite", "badge"];
+
+  function allowedInBox(box, el) {
+    var allow = box.classList.contains("pub__row") ? ALLOW_ROW : ALLOW_SIDE;
+    for (var i = 0; i < allow.length; i += 1) {
+      if (el.classList && el.classList.contains(allow[i])) return true;
+    }
+    return false;
+  }
+
+  function stripBoxBadges() {
+    Array.prototype.forEach.call(document.querySelectorAll(PUB_BOXES), function (box) {
+      Array.prototype.slice.call(box.childNodes).forEach(function (node) {
+        if (node.nodeType === 3) {
+          // 非空白文字节点：这些容器里的文字都写在元素内部，裸露的文字只可能是图标 / 符号
+          if ((node.nodeValue || "").replace(/[\s\u200b\ufeff]+/g, "")) box.removeChild(node);
+          return;
+        }
+        if (node.nodeType !== 1) return;
+        if (!allowedInBox(box, node)) box.removeChild(node);
+      });
+    });
+  }
+
+  /* 项目详情页的「论文 PDF · Paper」链接行：只保留有文字的站内链接。
+     扩展有时会在后面塞一个空 <a>（图标没加载出来时就是一块空的蓝色方块），
+     或者塞 img / span 节点，这里统统清掉，但保留链接之间的「·」文字。 */
+  var PAPER_LINKS = ".paper__links";
+
+  function stripPaperLinkBadges() {
+    Array.prototype.forEach.call(document.querySelectorAll(PAPER_LINKS), function (box) {
+      Array.prototype.slice.call(box.children).forEach(function (el) {
+        var tag = el.tagName ? el.tagName.toUpperCase() : "";
+        if (tag === "A") {
+          // 没有文字的链接：扩展注入的空按钮（本站链接都有「论文 PDF」「Paper」等文字）
+          if (!(el.textContent || "").replace(/[\s\u200b\ufeff]+/g, "")) box.removeChild(el);
+          return;
+        }
+        if (tag === "BR") return;
+        box.removeChild(el);
+      });
+    });
+  }
+
   function stripInjectedBadges() {
+    stripBoxBadges();
+    stripPaperLinkBadges();
     Array.prototype.forEach.call(document.querySelectorAll(BADGE_LINK), function (a) {
       // 扩展画在链接上的背景图角标（CSS 已用 !important 兜底，这里再清一次内联样式）
       if (a.style && a.style.backgroundImage && a.style.backgroundImage !== "none") {
