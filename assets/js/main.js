@@ -1097,21 +1097,47 @@
   })();
 
   /* ---------------- 外链角标兜底 ----------------
-     有些浏览器扩展 / 用户脚本会给 target="_blank" 的链接塞进一个小图标节点
+     有些浏览器扩展 / 用户脚本会给 target="_blank" 的链接加一个小图标，方式是
+     往链接里塞节点、插在链接前后，或者直接给链接刷 background-image
      （style.css 里也有对应的隐藏规则兜底）。论文列表、项目页的这些位置都是
-     纯文字链接，这里把「看起来像图标」的子节点直接清掉，避免不同浏览器环境下
-     多出莫名的图标、把排版挤乱。 */
+     纯文字链接，这里把「看起来像图标」的东西清掉，避免不同浏览器环境下多出
+     莫名的图标、把排版挤乱。 */
   var BADGE_LINK = ".mini-link, .pub__title a, .paper__links a";
+  var EXT_SCHEME = /^(chrome-extension|moz-extension|safari-extension|ms-browser-extension):/i;
   var badgeTimer = 0;
+
+  // 判断某个节点是不是「扩展塞进来的图标」：链接 / 按钮 / 换行不动，
+  // 有实际文字的节点不动，其余没字、带图片、带背景图、自定义元素一律算图标。
+  function isBadgeNode(el) {
+    if (!el || el.nodeType !== 1) return false;
+    var tag = el.tagName ? el.tagName.toUpperCase() : "";
+    if (tag === "A" || tag === "BUTTON" || tag === "BR") return false;
+    var text = (el.textContent || "").replace(/[\s\u200b\ufeff]+/g, "");
+    if (text.length > 1) return false;
+    if (el.shadowRoot) return true; // 扩展自定义元素
+    if (el.querySelector("img, svg, picture, canvas, iframe, video")) return true;
+    var src = (el.getAttribute && (el.getAttribute("src") || el.getAttribute("data-src"))) || "";
+    if (src && EXT_SCHEME.test(src)) return true;
+    if (window.getComputedStyle) {
+      var bg = window.getComputedStyle(el).backgroundImage;
+      if (bg && bg !== "none") return true;
+    }
+    return !text; // 纯空节点
+  }
 
   function stripInjectedBadges() {
     Array.prototype.forEach.call(document.querySelectorAll(BADGE_LINK), function (a) {
+      // 扩展画在链接上的背景图角标（CSS 已用 !important 兜底，这里再清一次内联样式）
+      if (a.style && a.style.backgroundImage && a.style.backgroundImage !== "none") {
+        a.style.backgroundImage = "none";
+      }
+      // 塞进链接里的图标节点
       Array.prototype.slice.call(a.children).forEach(function (el) {
-        var tag = el.tagName ? el.tagName.toUpperCase() : "";
-        if (tag !== "IMG" && tag !== "SVG" && tag !== "PICTURE" && tag !== "I" && tag !== "SPAN") return;
-        // 只清图标类节点：没有文字内容，或内部还带着图片 / SVG
-        var blank = !el.textContent.replace(/\s+/g, "");
-        if (blank || el.querySelector("img, svg")) a.removeChild(el);
+        if (isBadgeNode(el)) a.removeChild(el);
+      });
+      // 插在链接前 / 后的图标节点
+      [a.nextElementSibling, a.previousElementSibling].forEach(function (sib) {
+        if (sib && sib.parentNode && isBadgeNode(sib)) sib.parentNode.removeChild(sib);
       });
     });
   }
@@ -1125,8 +1151,12 @@
   }
 
   stripInjectedBadges();
-  // 扩展通常在文档加载末尾（甚至 load 之后）才注入，再补两次扫描
-  window.addEventListener("load", stripInjectedBadges);
+  // 扩展通常在文档加载末尾（甚至 load 之后）才注入，load 后再补扫几次
+  window.addEventListener("load", function () {
+    stripInjectedBadges();
+    window.setTimeout(stripInjectedBadges, 600);
+    window.setTimeout(stripInjectedBadges, 2000);
+  });
   if (window.MutationObserver) {
     new window.MutationObserver(scheduleBadgeSweep)
       .observe(document.body, { childList: true, subtree: true });

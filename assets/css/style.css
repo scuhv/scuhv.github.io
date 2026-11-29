@@ -1166,19 +1166,24 @@ a.card h3 {
 
 /* ------------------------------------------------------------
    外链角标的兜底处理
-   有些浏览器扩展 / 用户脚本会给 target="_blank" 的链接自动加一个
-   小图标（插在链接内部，或用 ::after 画出来）。论文列表、项目页的
-   这些位置都是纯文字链接，不需要任何角标，这里统一隐藏，避免不同
+   有些浏览器扩展 / 用户脚本会给 target="_blank" 的链接自动加一个小图标，
+   常见做法有四种：① ::before / ::after 伪元素；② 往链接里塞一个 img / svg /
+   自定义元素节点；③ 直接给链接加 background-image 画在文字后面；④ 把图标
+   节点插在链接的前后（同级）。
+   论文列表、项目页的这些位置都是纯文字链接，不需要任何角标，这里把前三种
+   用 CSS 直接关掉（第四种由 main.js 里 stripInjectedBadges 清理），避免不同
    浏览器环境下多出莫名的图标、把排版挤乱。
-   只作用于下面这几处纯文字链接，站内自己的箭头（.links a::after 等）
-   不受影响。
+   只作用于下面这几处纯文字链接，站内自己的箭头（.links a::after 等）不受影响。
+   选择器故意重复类名 / 属性，把优先级抬到最高，压过扩展注入的
+   a.mini-link[target="_blank"]::after 这类规则。
    ------------------------------------------------------------ */
-html body .mini-link::before,
-html body .mini-link::after,
-html body .pub__title a::before,
-html body .pub__title a::after,
-html body .paper__links a::before,
-html body .paper__links a::after {
+/* ① 伪元素 */
+html body .mini-link.mini-link.mini-link::before,
+html body .mini-link.mini-link.mini-link::after,
+html body .pub__title a[href][href][href]::before,
+html body .pub__title a[href][href][href]::after,
+html body .paper__links a[href][href][href]::before,
+html body .paper__links a[href][href][href]::after {
   content: none !important;
   display: none !important;
   background: none !important;
@@ -1188,21 +1193,30 @@ html body .paper__links a::after {
   height: 0 !important;
 }
 
-html body .mini-link > img,
-html body .mini-link > svg,
-html body .mini-link > picture,
-html body .mini-link > i,
-html body .mini-link > span,
-html body .pub__title a > img,
-html body .pub__title a > svg,
-html body .pub__title a > picture,
-html body .pub__title a > i,
-html body .pub__title a > span,
-html body .paper__links a > img,
-html body .paper__links a > svg,
-html body .paper__links a > picture,
-html body .paper__links a > i,
-html body .paper__links a > span,
+/* ② 链接内部的任何元素（这些链接目前都是纯文字，子节点只可能是注入的图标），
+   顺带把它们自己的伪元素一起关掉 */
+html body .mini-link.mini-link > *,
+html body .pub__title a[href][href] > *,
+html body .paper__links a[href][href] > *,
+html body .mini-link.mini-link > *::before,
+html body .mini-link.mini-link > *::after,
+html body .pub__title a[href][href] > *::before,
+html body .pub__title a[href][href] > *::after,
+html body .paper__links a[href][href] > *::before,
+html body .paper__links a[href][href] > *::after {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+/* ③ 扩展画在链接上的背景图角标 */
+html body .mini-link.mini-link,
+html body .pub__title a[href][href],
+html body .paper__links a[href][href] {
+  background-image: none !important;
+}
+
+/* 论文行右侧 / 标题里被塞进来的图片类节点 */
 html body .pub__title > img,
 html body .pub__title > svg,
 html body .pub__title > i,
