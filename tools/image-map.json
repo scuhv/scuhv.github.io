@@ -2301,6 +2301,31 @@
       }
     }
   },
+  "img/projects/b1c3f7ab-paper7f4a13.png": {
+    "orig_w": 1013,
+    "orig_h": 318,
+    "bytes_orig": 211877,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/b1c3f7ab-paper7f4a13-480.webp",
+        "w": 480,
+        "h": 151,
+        "bytes": 10710
+      },
+      "960": {
+        "path": "img/optimized/projects/b1c3f7ab-paper7f4a13-960.webp",
+        "w": 960,
+        "h": 301,
+        "bytes": 26596
+      },
+      "1013": {
+        "path": "img/optimized/projects/b1c3f7ab-paper7f4a13-1013.webp",
+        "w": 1013,
+        "h": 318,
+        "bytes": 28586
+      }
+    }
+  },
   "img/hardware/0ca09dff-1.jpg": {
     "orig_w": 4549,
     "orig_h": 2772,
