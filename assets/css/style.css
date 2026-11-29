@@ -1164,6 +1164,57 @@ a.card h3 {
   color: #ffbdb2;
 }
 
+/* ------------------------------------------------------------
+   外链角标的兜底处理
+   有些浏览器扩展 / 用户脚本会给 target="_blank" 的链接自动加一个
+   小图标（插在链接内部，或用 ::after 画出来）。论文列表、项目页的
+   这些位置都是纯文字链接，不需要任何角标，这里统一隐藏，避免不同
+   浏览器环境下多出莫名的图标、把排版挤乱。
+   只作用于下面这几处纯文字链接，站内自己的箭头（.links a::after 等）
+   不受影响。
+   ------------------------------------------------------------ */
+html body .mini-link::before,
+html body .mini-link::after,
+html body .pub__title a::before,
+html body .pub__title a::after,
+html body .paper__links a::before,
+html body .paper__links a::after {
+  content: none !important;
+  display: none !important;
+  background: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+html body .mini-link > img,
+html body .mini-link > svg,
+html body .mini-link > picture,
+html body .mini-link > i,
+html body .mini-link > span,
+html body .pub__title a > img,
+html body .pub__title a > svg,
+html body .pub__title a > picture,
+html body .pub__title a > i,
+html body .pub__title a > span,
+html body .paper__links a > img,
+html body .paper__links a > svg,
+html body .paper__links a > picture,
+html body .paper__links a > i,
+html body .paper__links a > span,
+html body .pub__title > img,
+html body .pub__title > svg,
+html body .pub__title > i,
+html body .pub__side > img,
+html body .pub__side > svg,
+html body .pub__side > picture,
+html body .pub__side > i {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
 /* 引用格式弹窗 */
 .cite-dialog {
   position: relative;

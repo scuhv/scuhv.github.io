@@ -1096,4 +1096,40 @@
     }
   })();
 
+  /* ---------------- 外链角标兜底 ----------------
+     有些浏览器扩展 / 用户脚本会给 target="_blank" 的链接塞进一个小图标节点
+     （style.css 里也有对应的隐藏规则兜底）。论文列表、项目页的这些位置都是
+     纯文字链接，这里把「看起来像图标」的子节点直接清掉，避免不同浏览器环境下
+     多出莫名的图标、把排版挤乱。 */
+  var BADGE_LINK = ".mini-link, .pub__title a, .paper__links a";
+  var badgeTimer = 0;
+
+  function stripInjectedBadges() {
+    Array.prototype.forEach.call(document.querySelectorAll(BADGE_LINK), function (a) {
+      Array.prototype.slice.call(a.children).forEach(function (el) {
+        var tag = el.tagName ? el.tagName.toUpperCase() : "";
+        if (tag !== "IMG" && tag !== "SVG" && tag !== "PICTURE" && tag !== "I" && tag !== "SPAN") return;
+        // 只清图标类节点：没有文字内容，或内部还带着图片 / SVG
+        var blank = !el.textContent.replace(/\s+/g, "");
+        if (blank || el.querySelector("img, svg")) a.removeChild(el);
+      });
+    });
+  }
+
+  function scheduleBadgeSweep() {
+    if (badgeTimer) return;
+    badgeTimer = window.setTimeout(function () {
+      badgeTimer = 0;
+      stripInjectedBadges();
+    }, 300);
+  }
+
+  stripInjectedBadges();
+  // 扩展通常在文档加载末尾（甚至 load 之后）才注入，再补两次扫描
+  window.addEventListener("load", stripInjectedBadges);
+  if (window.MutationObserver) {
+    new window.MutationObserver(scheduleBadgeSweep)
+      .observe(document.body, { childList: true, subtree: true });
+  }
+
 })();
