@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 
 RAW_IMAGE_EXTS = {".jpg", ".jpeg", ".png"}
-FULL_COPY_DIRS = ("profile", "assets/css", "assets/js", "assets/theses")
+FULL_COPY_DIRS = ("profile", "assets/css", "assets/js", "assets/theses", "assets/pdf")
 ASSET_IMAGE_DIRS = ("assets/img", "assets/cert")
 
 LINK_RE = re.compile(r'(?:src|href|data-full)="([^"]+)"')

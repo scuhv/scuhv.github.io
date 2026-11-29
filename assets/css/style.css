@@ -1146,6 +1146,24 @@ a.card h3 {
   cursor: pointer;
 }
 
+/* 「查看论文」：论文列表里指向原文 PDF 的按钮 */
+.mini-link--pdf {
+  color: #b03a2e;
+  font-weight: 600;
+}
+
+.mini-link--pdf:hover {
+  color: #8f2f25;
+}
+
+:root[data-theme="dark"] .mini-link--pdf {
+  color: #ff9a8b;
+}
+
+:root[data-theme="dark"] .mini-link--pdf:hover {
+  color: #ffbdb2;
+}
+
 /* 引用格式弹窗 */
 .cite-dialog {
   position: relative;
@@ -3005,6 +3023,15 @@ dialog.cert-dialog:not([open]) {
 
 .paper__links a:hover {
   background: #255c99;
+}
+
+/* 论文 PDF 按钮：和普通链接区分开，深浅色模式下都保持可读 */
+.paper__links a.paper__pdf {
+  background: #b03a2e;
+}
+
+.paper__links a.paper__pdf:hover {
+  background: #8f2f25;
 }
 
 /* 没有配图的条目：链接行下方补一条分隔线 */

@@ -1385,6 +1385,31 @@
       }
     }
   },
+  "img/projects/b1c3f7ab-paper53b35d.png": {
+    "orig_w": 1447,
+    "orig_h": 900,
+    "bytes_orig": 519628,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/b1c3f7ab-paper53b35d-480.webp",
+        "w": 480,
+        "h": 299,
+        "bytes": 24780
+      },
+      "960": {
+        "path": "img/optimized/projects/b1c3f7ab-paper53b35d-960.webp",
+        "w": 960,
+        "h": 597,
+        "bytes": 59842
+      },
+      "1447": {
+        "path": "img/optimized/projects/b1c3f7ab-paper53b35d-1447.webp",
+        "w": 1447,
+        "h": 900,
+        "bytes": 96292
+      }
+    }
+  },
   "img/projects/b1c3f7ab-paper546016.png": {
     "orig_w": 1488,
     "orig_h": 809,
@@ -1407,6 +1432,75 @@
         "w": 1488,
         "h": 809,
         "bytes": 97946
+      }
+    }
+  },
+  "img/projects/b1c3f7ab-papera87ef6.png": {
+    "orig_w": 1272,
+    "orig_h": 759,
+    "bytes_orig": 282811,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/b1c3f7ab-papera87ef6-480.webp",
+        "w": 480,
+        "h": 286,
+        "bytes": 14236
+      },
+      "960": {
+        "path": "img/optimized/projects/b1c3f7ab-papera87ef6-960.webp",
+        "w": 960,
+        "h": 573,
+        "bytes": 30402
+      },
+      "1272": {
+        "path": "img/optimized/projects/b1c3f7ab-papera87ef6-1272.webp",
+        "w": 1272,
+        "h": 759,
+        "bytes": 39490
+      }
+    }
+  },
+  "img/projects/b1c3f7ab-paperb4a47f.png": {
+    "orig_w": 570,
+    "orig_h": 218,
+    "bytes_orig": 48845,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/b1c3f7ab-paperb4a47f-480.webp",
+        "w": 480,
+        "h": 184,
+        "bytes": 12008
+      },
+      "570": {
+        "path": "img/optimized/projects/b1c3f7ab-paperb4a47f-570.webp",
+        "w": 570,
+        "h": 218,
+        "bytes": 14592
+      }
+    }
+  },
+  "img/projects/b1c3f7ab-paperebe34f.png": {
+    "orig_w": 1748,
+    "orig_h": 911,
+    "bytes_orig": 513589,
+    "variants": {
+      "480": {
+        "path": "img/optimized/projects/b1c3f7ab-paperebe34f-480.webp",
+        "w": 480,
+        "h": 250,
+        "bytes": 18416
+      },
+      "960": {
+        "path": "img/optimized/projects/b1c3f7ab-paperebe34f-960.webp",
+        "w": 960,
+        "h": 500,
+        "bytes": 42212
+      },
+      "1748": {
+        "path": "img/optimized/projects/b1c3f7ab-paperebe34f-1748.webp",
+        "w": 1748,
+        "h": 911,
+        "bytes": 85906
       }
     }
   },
